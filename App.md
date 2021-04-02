@@ -1,4 +1,4 @@
-# Component
+# Bluetooth.bt
 
 ## Class #1
 --- insert functions here ---
@@ -8,9 +8,3 @@
 
 
 #### Test #1
-
-aaaa
-
-##### Test #2
-
-aaa
