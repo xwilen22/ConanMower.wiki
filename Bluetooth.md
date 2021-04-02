@@ -1,3 +1,0 @@
-The purpose of having bluetooth...
-# GetData() : Returns data[]
-This is my data function XD
