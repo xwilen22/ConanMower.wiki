@@ -1,5 +1,7 @@
-# Class #1
+# Component
+
+## Class #1
 --- insert functions here ---
 
-## Function #1
+### Function #1
 --- insert text here ---
