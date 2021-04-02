@@ -1,5 +1,5 @@
-# Function #1
+# Class #1
 --- insert text here ---
 
-# Function #2
+## Function #1
 --- insert text here ---
