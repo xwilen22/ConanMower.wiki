@@ -1,3 +1,3 @@
 Welcome to the ConanMower wiki!
 
-[Convention]()
+[Conventions](https://github.com/xwilen22/ConanMower/wiki/_Conventions)
