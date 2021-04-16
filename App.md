@@ -1,5 +1,6 @@
 
 # UI/UX
+![UI/UX Mockup](https://imgur.com/a/TvQtb5l)
 ## AutoFragment.kt
 --- Fragment for automatic driviing of the mower ---
 
