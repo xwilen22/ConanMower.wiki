@@ -27,8 +27,7 @@ Sets up the navigation by referencing the navigation graph
 --- insert text here ---
 
 ***
-# Database/Firestore (Comm w/ Raspb. Pi)
-
+# Database/Firestore 
 ## Class #1
 --- insert functions here ---
 
