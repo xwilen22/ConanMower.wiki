@@ -21,8 +21,6 @@
 ***
 # BLUETOOTH (COMM W/ AURDINO)
 
-# Bluetooth.bt
-
 ## Class #1
 --- insert functions here ---
 
@@ -31,8 +29,6 @@
 
 ***
 # DATABASE/FIRESTORE (COMM W/ RASPB. PI)
-
-# Bluetooth.bt
 
 ## Class #1
 --- insert functions here ---
