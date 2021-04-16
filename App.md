@@ -1,4 +1,4 @@
-# UI/UX (FRONTEND)
+# UI/UX (Frontend)
 ![UI/UX Mockup](https://i.ibb.co/S5MJBr1/Conan-Mockup.png)
 ## AutoFragment.kt
 Fragment for automatic driving of the mower
@@ -18,7 +18,7 @@ Sets up the navigation by referencing the navigation graph
 Sets up the navigation by referencing the navigation graph
 
 ***
-# BLUETOOTH (COMM W/ AURDINO)
+# Blueetooth (Comm w/ Arduino)
 
 ## Class #1
 --- insert functions here ---
@@ -27,7 +27,7 @@ Sets up the navigation by referencing the navigation graph
 --- insert text here ---
 
 ***
-# DATABASE/FIRESTORE (COMM W/ RASPB. PI)
+# Database/Firestore (Comm w/ Raspb. Pi)
 
 ## Class #1
 --- insert functions here ---
