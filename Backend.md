@@ -2,8 +2,8 @@ Purpose of the Backend is to parse positional data sent from the mower to a data
 
 ## Database
 Consists only of one entity.
-### TravelledPath
-Represents the travelled path.
+### TraveledPath
+Represents the traveled path.
 
 
 ![ER-Diagram for Mower database](https://i.ibb.co/ZLysV2q/Conan-Mower-DBDocument.png)
@@ -12,7 +12,7 @@ Represents the travelled path.
 
 **CurrentAngle** The current relative angle of the mower.
 
-**TavelledDistance** How many centimeters(?) the Mower have traveled from the start of its path until the end.
+**TraveledDistance** How many centimeters(?) the Mower have traveled from the start of its path until the end.
 
 **EndedByBorder** Did the mower change direction because of the border (true) or because of a obstacle (false).
 
