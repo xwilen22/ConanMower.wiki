@@ -1,22 +1,21 @@
 # UI/UX
 ![UI/UX Mockup](https://i.ibb.co/S5MJBr1/Conan-Mockup.png)
 ## AutoFragment.kt
---- Fragment for automatic driviing of the mower ---
+Fragment for automatic driving of the mower
 
 ### setUpNavigationButtons()
---- Sets up the navigation by referencing the navigation graph ---
+Sets up the navigation by referencing the navigation graph
 
 ## ManualFragment.kt
---- Fragment for driving the mower manually ---
+Fragment for driving the mower manually
 
 ### setUpNavigationButtons()
---- Sets up the navigation by referencing the navigation graph ---
+Sets up the navigation by referencing the navigation graph
 
 ## PathFragment.kt
---- insert functions here ---
 
 ### setUpNavigationButtons()
---- Sets up the navigation by referencing the navigation graph ---
+Sets up the navigation by referencing the navigation graph
 
 ***
 # BLUETOOTH (COMM W/ AURDINO)
