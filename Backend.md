@@ -6,7 +6,7 @@ Consists only of one entity.
 Represents the traveled path.
 
 
-![ER-Diagram for Mower database](https://i.ibb.co/ZLysV2q/Conan-Mower-DBDocument.png)
+![ER-Diagram for Mower database](https://i.ibb.co/jTqbGSP/Traveled-Path-Diagram.png)
 
 **EndTime** Timestamp when the path was ended.
 
