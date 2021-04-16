@@ -1,4 +1,4 @@
-
+![](https://imgur.com/a/TvQtb5l)
 # UI/UX
 ![UI/UX Mockup](https://imgur.com/a/TvQtb5l)
 ## AutoFragment.kt
