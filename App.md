@@ -1,4 +1,4 @@
-# UI/UX
+# UI/UX (FRONTEND)
 ![UI/UX Mockup](https://i.ibb.co/S5MJBr1/Conan-Mockup.png)
 ## AutoFragment.kt
 Fragment for automatic driving of the mower
