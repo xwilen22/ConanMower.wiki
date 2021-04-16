@@ -26,28 +26,28 @@ This class is used as a setup-class to store attributes connecting to the Travel
   
 #### Method: Constructor
 The constructor provides the collection and document names to the attributes.
-  
+
 #### Method: getCollectionName
 Fetches the name of the TraveledPaths collection used in the database. This collection contains the document "TraveledPath".
-  
+
 #### Method: getDocumentName
 Fetches the name of the TraveledPath document used in the database. This is where the data is found.
 
-
+____________________
 ### Class: TraveledPathData
 This class contains all of the attributes used to store data in the TraveledPath document in the database. The data attributes are:
 - currentAngle: Int
 - traveledDistance: Int
 - endedByBorder: Bool
 - endTime: Datetime
-  
+
 #### Method: Constructor
 The constructor assigns each attribute with the input parameters sent from the mower. The current date time is also generated here.
-  
+
 #### Method: getDictionary
 This function returns a dictionary consisting of each attribute used in the traveled path document in the database.
 
-
+____________________
 ### Class: FirebaseClient
 This class handles the connection and each call to and from the database.
   
