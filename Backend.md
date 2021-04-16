@@ -55,3 +55,7 @@ The constructor establishes a connection to the database and assigns an attribut
 
 #### Method: InsertItem
 This function is used to insert an item into the database.
+
+
+## mowerSerializer.py
+Retrieves and parses data from Mower via serial port
