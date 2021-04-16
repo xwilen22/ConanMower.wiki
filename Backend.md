@@ -15,3 +15,13 @@ Represents the travelled path.
 **TavelledDistance** How many meters(?) the Mower have travelled from the start of its path until the end.
 
 **EndedByBorder** Did the mower change direction because of the border (true) or because of a obstacle (false).
+
+
+## firebaseClient.py
+Handles everything related to the database
+### Class: TraveledPathSettings
+This class is used as a setup-class to store attributes connecting to the TraveledPath document in the Cloud Firestore database. 
+#### constructor
+The constructor provides the collection and document names to the attributes.
+
+
