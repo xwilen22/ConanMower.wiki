@@ -20,7 +20,7 @@ Represents the travelled path.
 ## firebaseClient.py
 Handles everything related to the database
 
-
+____________________
 ### Class: TraveledPathSettings
 This class is used as a setup-class to store attributes connecting to the TraveledPath document in the Cloud Firestore database. 
   
