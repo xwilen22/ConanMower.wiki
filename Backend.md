@@ -21,7 +21,6 @@ Represents the travelled path.
 Handles everything related to the database
 ### Class: TraveledPathSettings
 This class is used as a setup-class to store attributes connecting to the TraveledPath document in the Cloud Firestore database. 
-
 #### Method: Constructor
 The constructor provides the collection and document names to the attributes.
 #### Method: getCollectionName
