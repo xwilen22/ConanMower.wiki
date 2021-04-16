@@ -1,4 +1,4 @@
-The backend ends the back
+Purpose of the Backend is to parse positional data sent from the mower to a database accessible by the application
 
 ## Database
 Consists only of one entity.
