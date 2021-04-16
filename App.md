@@ -1,7 +1,5 @@
 
 # UI/UX
-# Bluetooth.bt
-
 ## AutoFragment.kt
 --- insert functions here ---
 
