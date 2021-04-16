@@ -2,7 +2,19 @@
 # UI/UX
 # Bluetooth.bt
 
-## Class #1
+## AutoFragment.kt
+--- insert functions here ---
+
+### Function #1
+--- insert text here ---
+
+## ManualFragment.kt
+--- insert functions here ---
+
+### Function #1
+--- insert text here ---
+
+## PathFragment.kt
 --- insert functions here ---
 
 ### Function #1
