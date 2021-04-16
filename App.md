@@ -1,22 +1,22 @@
 
 # UI/UX
 ## AutoFragment.kt
---- insert functions here ---
+--- Fragment for automatic driviing of the mower ---
 
-### Function #1
---- insert text here ---
+### setUpNavigationButtons()
+--- Sets up the navigation by referencing the navigation graph ---
 
 ## ManualFragment.kt
---- insert functions here ---
+--- Fragment for driving the mower manually ---
 
-### Function #1
---- insert text here ---
+### setUpNavigationButtons()
+--- Sets up the navigation by referencing the navigation graph ---
 
 ## PathFragment.kt
 --- insert functions here ---
 
-### Function #1
---- insert text here ---
+### setUpNavigationButtons()
+--- Sets up the navigation by referencing the navigation graph ---
 
 ***
 # BLUETOOTH (COMM W/ AURDINO)
