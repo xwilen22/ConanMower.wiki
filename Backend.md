@@ -64,15 +64,15 @@ This function is used to insert an item into the database.
 ## mowerSerialiser.py
 Handles everything related to the serial port used in connection to the Arduino.
 
-### Class: SerialClient
+### Class: SerialConnection
 
-#### Method: getSerialConnection(serialPortString)
+#### Method: Constructor(serialPortString)
 returns an initialized object to a specific port specified as parameter.
 
-#### Method: getObjectOnRecieve(serialConnection)
+#### Method: getObjectOnRecieve()
 returns the 5 incoming bytes from the serial port specified in the connection.
 
-#### Method: getDataClass(bytearray)
+#### Method: getDataClass(retrievedByteList)
 This method takes the bytearray sent from the arduino, parses it, and returns the correct attributes as a dictionary.
 
 ***
