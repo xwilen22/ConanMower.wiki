@@ -60,19 +60,19 @@ This function is used to insert an item into the database.
 
 Data that is sent from the Mower:
 
-Angle change
+**Angle change**
 * Size: 1 Byte + 1 Byte
 1. Turned left - Boolean
 2. Relative turn (Degrees) - Integer
 
 
-Traveled distance
+**Traveled distance**
 * Size: 2 Bytes
 1. Distance (Centimeters) - Integer
 2. -||-
 
 
-Stopped because of obstacle
+**Stopped because of obstacle**
 * Size: 1 Byte
 1. Stopped because of obstacle - Boolean
 
