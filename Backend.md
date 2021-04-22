@@ -56,9 +56,20 @@ This class handles the connection and each call to and from the database.
 #### Method: Constructor
 The constructor establishes a connection to the database and assigns an attribute for each document used from the database. Right now, it's just the TraveledPath document.
 
-#### Method: InsertItem
+#### Method: InsertItem()
 This function is used to insert an item into the database.
 
+
+## mowerSerialiser.py
+Handles everything related to the serial port used in connection to the Arduino.
+
+### Class: SerialClient
+
+#### Method: getSerialConnection(serialPortString)
+returns an initialized object to a specific port specified as parameter.
+
+#### Method: getObjectOnRecieve(serialConnection)
+returns the 5 incoming bytes from the serial port specified in the connection.
 
 ## Protocol: Mower › Backend
 
