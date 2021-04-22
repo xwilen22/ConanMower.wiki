@@ -71,6 +71,7 @@ returns an initialized object to a specific port specified as parameter.
 #### Method: getObjectOnRecieve(serialConnection)
 returns the 5 incoming bytes from the serial port specified in the connection.
 
+***
 ## Protocol: Mower › Backend
 
 How data is defined and sent on communication between the Mower and the Backend
