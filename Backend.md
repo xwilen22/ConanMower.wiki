@@ -5,7 +5,6 @@ Consists only of one entity.
 ### TraveledPath
 Represents the traveled path.
 
-
 ![ER-Diagram for Mower database](https://i.ibb.co/jTqbGSP/Traveled-Path-Diagram.png)
 
 **EndTime** Timestamp when the path was ended.
@@ -32,7 +31,7 @@ Fetches the name of the TraveledPaths collection used in the database. This coll
 #### Method: getDocumentName
 Fetches the name of the TraveledPath document used in the database. This is where the data is found.
 
-____________________
+***
 ### Class: TraveledPathData
 This class contains all of the attributes used to store data in the TraveledPath document in the database. The data attributes are:
 - currentAngle: Int
@@ -46,7 +45,7 @@ The constructor assigns each attribute with the input parameters sent from the m
 #### Method: getDictionary
 This function returns a dictionary consisting of each attribute used in the traveled path document in the database.
 
-____________________
+***
 ### Class: FirebaseClient
 This class handles the connection and each call to and from the database.
 
@@ -56,6 +55,18 @@ The constructor establishes a connection to the database and assigns an attribut
 #### Method: InsertItem
 This function is used to insert an item into the database.
 
+
+## Protocol: Mower › Backend
+Data that is sent from the Mower:
+
+Angle change
+Size: Y Bytes
+
+Traveled distance
+Size: X Bytes
+
+Stopped because of obstacle
+Size: 1 Bit
 
 ## mowerSerializer.py
 Retrieves and parses data from Mower via serial port
