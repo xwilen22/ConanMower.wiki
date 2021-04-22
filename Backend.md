@@ -19,7 +19,7 @@ Represents the traveled path.
 
 **EndedByBorder** Did the mower change direction because of the border (true) or because of a obstacle (false).
 
-## /data/traveledPath.py
+## data/traveledPath.py
 
 ### Class: TraveledPathData
 This class contains all of the attributes used to store data in the TraveledPath document in the database. The data attributes are:
