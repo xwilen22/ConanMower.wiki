@@ -58,8 +58,9 @@ This function is used to insert an item into the database.
 
 ## Protocol: Mower › Backend
 
-Data that is sent from the Mower:
+How data is defined and sent on communication between the Mower and the Backend
 
+### Data
 **Angle change**
 * Size: 1 Byte + 1 Byte
 1. Turned left - Boolean
