@@ -19,7 +19,22 @@ Represents the traveled path.
 
 **EndedByBorder** Did the mower change direction because of the border (true) or because of a obstacle (false).
 
+## /data/traveledPath.py
 
+### Class: TraveledPathData
+This class contains all of the attributes used to store data in the TraveledPath document in the database. The data attributes are:
+- currentAngle: Int
+- traveledDistance: Int
+- endedByBorder: Bool
+- endTime: Datetime
+
+#### Method: Constructor
+The constructor assigns each attribute with the input parameters sent from the mower. The current date time is also generated here.
+
+#### Method: getDictionary
+This function returns a dictionary consisting of each attribute used in the traveled path document in the database.
+
+***
 ## firebaseClient.py
 Handles everything related to the database
 
@@ -34,20 +49,6 @@ Fetches the name of the TraveledPaths collection used in the database. This coll
 
 #### Method: getDocumentName
 Fetches the name of the TraveledPath document used in the database. This is where the data is found.
-
-***
-### Class: TraveledPathData
-This class contains all of the attributes used to store data in the TraveledPath document in the database. The data attributes are:
-- currentAngle: Int
-- traveledDistance: Int
-- endedByBorder: Bool
-- endTime: Datetime
-
-#### Method: Constructor
-The constructor assigns each attribute with the input parameters sent from the mower. The current date time is also generated here.
-
-#### Method: getDictionary
-This function returns a dictionary consisting of each attribute used in the traveled path document in the database.
 
 ***
 ### Class: FirebaseClient
