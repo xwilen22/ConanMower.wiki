@@ -59,7 +59,7 @@ The constructor establishes a connection to the database and assigns an attribut
 #### Method: InsertItem()
 This function is used to insert an item into the database.
 
-
+***
 ## mowerSerialiser.py
 Handles everything related to the serial port used in connection to the Arduino.
 
