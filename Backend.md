@@ -70,7 +70,7 @@ Traveled distance
 * Size: 2 Bytes
 
 
-    1 - 2. Distance (Centimeters) - Integer
+   1 - 2. Distance (Centimeters) - Integer
 
 
 Stopped because of obstacle
