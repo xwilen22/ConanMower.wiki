@@ -60,20 +60,22 @@ This function is used to insert an item into the database.
 Data that is sent from the Mower:
 
 Angle change
-Size: 1 Byte + 1 Byte
+*Size: 1 Byte + 1 Byte
 1. Turned left - Boolean
 2. Relative turn (Degrees) - Integer
 
+
 Traveled distance
-Size: 2 Bytes
-1 - 2: Distance (Centimeters) - Integer
+*Size: 2 Bytes
+1 - 2. Distance (Centimeters) - Integer
+
 
 Stopped because of obstacle
-Size: 1 Byte
-1: Stopped because of obstacle - Boolean
+*Size: 1 Byte
+1. Stopped because of obstacle - Boolean
 
-
-Angle - Distance - Stopped because of obstacle
+###Order of data
+**Angle - Distance - Stopped**
 
 ## mowerSerializer.py
 Retrieves and parses data from Mower via serial port
