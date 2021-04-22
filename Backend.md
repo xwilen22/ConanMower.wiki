@@ -15,7 +15,7 @@ Represents the traveled path.
 
 **CurrentAngle** The current relative angle of the mower.
 
-**TraveledDistance** How many centimeters(?) the Mower have traveled from the start of its path until the end.
+**TraveledDistance** How many centimeters the Mower have traveled from the start of its path until the end.
 
 **EndedByBorder** Did the mower change direction because of the border (true) or because of a obstacle (false).
 
