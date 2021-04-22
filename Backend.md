@@ -57,6 +57,7 @@ This function is used to insert an item into the database.
 
 
 ## Protocol: Mower › Backend
+
 Data that is sent from the Mower:
 
 Angle change
@@ -67,6 +68,8 @@ Angle change
 
 Traveled distance
 * Size: 2 Bytes
+
+
 1 - 2. Distance (Centimeters) - Integer
 
 
