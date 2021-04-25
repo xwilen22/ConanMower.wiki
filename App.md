@@ -52,6 +52,16 @@ Calls the sendHeartbeatToArduino() function one time and then creates a new back
 ### sendHeartbeatToArduino()
 Responsible for passing data to the writeCharacteristics() function regarding heartbeat.
 
+## BluetoothReceiver.kt
+
+### onReceive()
+Responsible for handling state-changes in the bluetooth adapter such as if the bluetooth adapter is turned off and if a new bluetooth device has been found when the startDiscovery() function has been called on the bluetooth adapter.
+
+### promptUserToEnableBluetooth()
+Responsible for prompting the user to turn on bluetooth on the device.
+
+### 
+
 ***
 # Database/Firestore 
 ## Class #1
