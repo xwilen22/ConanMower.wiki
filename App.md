@@ -20,11 +20,13 @@ Sets up the navigation by referencing the navigation graph
 ***
 # Blueetooth (Comm w/ Arduino)
 
-## Class #1
---- insert functions here ---
+## BluetoothConnectionHandler.kt
 
-### Function #1
---- insert text here ---
+### startDiscovery()
+Discovers other bluetooth devices and cancels the discovery after 20 seconds if not connection has already been made.
+
+### initiateBluetoothConnectionToArduino()
+Loops through previously bonded devices and checks if the arduino is among them. If it is, the connectBluetoothToArduino() function is called which tries to establish a bluetooth connection to the arduino. If the arduino is not among previously paired devices, then the startDiscovery() function is called.
 
 ***
 # Database/Firestore 
