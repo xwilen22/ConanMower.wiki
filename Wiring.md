@@ -7,6 +7,7 @@
 #### Line follower - port 10
 #### Right motor - M1
 #### Left motor - M2
+#### Raspberry Pi Zero serial - port 5
 
 ***
 
