@@ -1,3 +1,9 @@
+## Table of Contents
+* [UI/UX (Frontend)](https://github.com/xwilen22/ConanMower/wiki/App#UI/UX (Frontend))
+* [Bluetooth (Comm w/ Arduino)](https://github.com/xwilen22/ConanMower/wiki/App#Bluetooth (Comm w/ Arduino))
+* [Database/Firestore](https://github.com/xwilen22/ConanMower/wiki/App#Database/Firestore)
+
+
 # UI/UX (Frontend)
 ![UI/UX Mockup](https://i.ibb.co/S5MJBr1/Conan-Mockup.png)
 ## AutoFragment.kt
