@@ -21,11 +21,11 @@ This class contains functions for controlling the DC motors.
 
 #### Function: void StartMeasureRight();
 
-#### Function: void getDistanceLeft();
+#### Function: long getDistanceLeft();
 
-#### Function: void getDistanceRight();
+#### Function: long getDistanceRight();
 
-#### Function: void getAngleLeft();
+#### Function: int getAngleLeft();
 
 
 
