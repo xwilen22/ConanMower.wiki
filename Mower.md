@@ -1,12 +1,18 @@
-![](https://i.ibb.co/TK7DnhH/mower-state-machine.png)
 
-![](https://i.ibb.co/CbqL7fN/mower-flowchart.png)
 
 ## Table of Contents
 * [Mower](https://github.com/xwilen22/ConanMower/wiki/Mower#Mower)
 * [Class: Encoder](https://github.com/xwilen22/ConanMower/wiki/Mower#Class-Encoder)
 * [Heartbeat](https://github.com/xwilen22/ConanMower/wiki/Mower#Class-Heartbeat)
 * [LedRing](https://github.com/xwilen22/ConanMower/wiki/Mower#Class-LedRing)
+* [Motor](https://github.com/xwilen22/ConanMower/wiki/Mower#Class-Motor)
+* [ManualControl](https://github.com/xwilen22/ConanMower/wiki/Mower#Class-ManualControl)
+
+
+## Pics
+![](https://i.ibb.co/TK7DnhH/mower-state-machine.png)
+
+![](https://i.ibb.co/CbqL7fN/mower-flowchart.png)
 ## Mower
 
 ## Class: Encoder
@@ -54,7 +60,7 @@
 #### Function: void turnRight(int moveSpeed);
 #### Function: int turnAngle(int minAngle,int maxAngle);
 
-## manualControl.h
+## ManualControl.h
 #### struct Commands
 - type: unsigned char
 - command: unsigned char
