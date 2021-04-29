@@ -1,6 +1,6 @@
-![](https://i.ibb.co/G9XSJ3t/Blank-diagram-Algorithm-flowchart-example.png)
+![](https://i.ibb.co/TK7DnhH/mower-state-machine.png)
 
-![](https://i.ibb.co/41D2vV6/Blank-diagram-Algorithm-flowchart-example-1.png)
+![](https://i.ibb.co/CbqL7fN/mower-flowchart.png)
 
 ## Table of Contents
 * [Mower](https://github.com/xwilen22/ConanMower/wiki/Mower#Mower)
