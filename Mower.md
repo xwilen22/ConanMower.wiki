@@ -50,6 +50,9 @@
 #### Function: int turnAngle(int minAngle,int maxAngle);
 
 ## manualControl.h
-##### hej
+#### struct Commands
+- type: unsigned char
+- command: unsigned char
+- heartBeat: bool
 #### Function:void readBT(struct Commands *command, MeBluetooth *bluetooth) 
 #### Function: void sendToRbp
