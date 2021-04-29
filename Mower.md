@@ -21,7 +21,7 @@
 
 ### Class: Encoder
 This class keeps track of the motors movement.
-#### Constructor: Encoder();
+#### ```Constructor: Encoder();```
 This constructor resets the motors position.
 #### Function: void addPulseLeft();
 This function adds a pulse to the left motor counter.
