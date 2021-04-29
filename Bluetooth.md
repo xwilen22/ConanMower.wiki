@@ -1,2 +1,2 @@
 # Bluetooth protocol: App -> Mower
-![](https://i.ibb.co/wdnVfDc/bluetooth-protocol.png)
+![](https://i.ibb.co/Q9BbsrY/bluetooth-protocol.png)
