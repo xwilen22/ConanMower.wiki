@@ -50,5 +50,6 @@
 #### Function: int turnAngle(int minAngle,int maxAngle);
 
 ## manualControl.h
+##### hej
 #### Function:void readBT(struct Commands *command, MeBluetooth *bluetooth) 
 #### Function: void sendToRbp
