@@ -28,8 +28,8 @@ This class contains functions for controlling the DC motors.
 #### Function getAngleLeft();
 
 #### Private
--posLeft
--posRight
+- posLeft
+- posRight
 
 ## Class: Heartbeat
 
