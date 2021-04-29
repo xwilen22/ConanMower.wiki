@@ -5,9 +5,8 @@
 ## Mower
 
 ## Class: Encoder
-This class contains functions for controlling the DC motors.
 
-#### Function: Encoder();
+#### Constructor: Encoder();
 
 #### Function: void addPulseLeft();
 
@@ -30,9 +29,24 @@ This class contains functions for controlling the DC motors.
 
 
 ## Class: Heartbeat
+#### Constructor: Heartbeat(int);
+#### Function: void activate();
+#### Function: void deactive();
+#### Function: void beat();
+#### Function: bool isTimeout();
 
 ## Class: LedRing
+#### Constructor: LedRing(MeRGBLed*);
+#### Function: void colorLoop(int,int,int);
+#### Function: void fullCircle(int,int,int);
+#### Function: void startUpBlink(int,int,int);
 
 ## Class: Motor
+#### Constructor: Motor(int, int,int,int,int,int);
+#### Function: void break();
+#### Function: void moveSpeed(int);
+#### Function: void turnLeft(int);
+#### Function: void turnRight(int);
+#### Function: int turnAngle(int,int);
 
 ## Class: manualControl
