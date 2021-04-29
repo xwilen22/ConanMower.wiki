@@ -7,29 +7,27 @@
 ## Class: Encoder
 This class contains functions for controlling the DC motors.
 
-#### Function Encoder();
+#### Function: Encoder();
 
-#### Function addPulseLeft();
+#### Function: void addPulseLeft();
 
-#### Function subtractPulseLeft();
+#### Function: void subtractPulseLeft();
 
-#### Function addPulseRight();
+#### Function: void addPulseRight();
 
-#### Function subtractPulseRight();
+#### Function: void subtractPulseRight();
 
-#### Function startMeasureLeft();
+#### Function: void startMeasureLeft();
 
-#### Function StartMeasureRight();
+#### Function: void StartMeasureRight();
 
-#### Function getDistanceLeft();
+#### Function: void getDistanceLeft();
 
-#### Function getDistanceRight();
+#### Function: void getDistanceRight();
 
-#### Function getAngleLeft();
+#### Function: void getAngleLeft();
 
-#### Private
-- posLeft
-- posRight
+
 
 ## Class: Heartbeat
 
