@@ -4,12 +4,37 @@
 
 ## Mower
 
-## Encoder
+## Class: Encoder
+This class contains functions for controlling the DC motors.
 
-## Heartbeat
+#### Function Encoder();
 
-## LedRing
+#### Function addPulseLeft();
 
-## Motor
+#### Function subtractPulseLeft();
 
-## manualControl
+#### Function addPulseRight();
+
+#### Function subtractPulseRight();
+
+#### Function startMeasureLeft();
+
+#### Function StartMeasureRight();
+
+#### Function getDistanceLeft();
+
+#### Function getDistanceRight();
+
+#### Function getAngleLeft();
+
+#### Private
+-posLeft
+-posRight
+
+## Class: Heartbeat
+
+## Class: LedRing
+
+## Class: Motor
+
+## Class: manualControl
