@@ -5,6 +5,8 @@
 ## Table of Contents
 * [Mower](https://github.com/xwilen22/ConanMower/wiki/Mower#Mower)
 * [Class: Encoder](https://github.com/xwilen22/ConanMower/wiki/Mower#Class-Encoder)
+* [Heartbeat](https://github.com/xwilen22/ConanMower/wiki/Mower#Class-Heartbeat)
+* [LedRing](https://github.com/xwilen22/ConanMower/wiki/Mower#Class-LedRing)
 ## Mower
 
 ## Class: Encoder
