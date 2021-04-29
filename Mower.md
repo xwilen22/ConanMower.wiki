@@ -38,20 +38,22 @@
 #### Function: int getAngleLeft();
 
 
-
-## Class: Heartbeat
+## Heartbeat.h
+### Class: Heartbeat
 #### Constructor: Heartbeat(int timeout);
 #### Function: void activate();
 #### Function: void deactive();
 #### Function: void beat();
 #### Function: bool isTimeout();
 
-## Class: LedRing
+## LedRing.h
+### Class: LedRing
 #### Constructor: LedRing(MeRGBLed* led);
 #### Function: void colorLoop(int r,int g,int b);
 #### Function: void fullCircle(int r,int g,int b);
 #### Function: void startUpBlink(int r,int g,int b);
 
+# Motor.h
 ## Class: Motor
 #### Constructor: Motor(int pwmMotor1, int dir_M1_1, int dir_M1_2, int pwmMotor2, int dir_M2_1, int dir_M2_2);
 #### Function: void break();
