@@ -23,24 +23,24 @@
 This class keeps track of the motors movement.
 #### Constructor: ```Encoder()```
 This constructor resets the motors position.
-#### Function: ```void addPulseLeft()```
-This function adds a pulse to the left motor counter.
-#### Function: ```void subtractPulseLeft()```
-This function removes a pulse from the left motor counter.
-#### Function: ```void addPulseRight()```
-This function adds a pulse to the right motor counter.
-#### Function: ```void subtractPulseRight()```
-This function removes a pulse from the right motor counter.
-#### Function: ```void startMeasureLeft()```
-This function resets the left motor counter.
-#### Function: ```void startMeasureRight()```
-This function resets the right motor counter.
-#### Function: ```long getDistanceLeft()```
-This function returns the distance the left motor has traveled.
-#### Function: ```long getDistanceRight()```
-This function returns the distance the right motor has traveled.
-#### Function: ```int getAngleLeft()```
-This function returns the absolute unit of the angled turned.
+#### Method: ```void addPulseLeft()```
+This method adds a pulse to the left motor counter.
+#### Method: ```void subtractPulseLeft()```
+This method removes a pulse from the left motor counter.
+#### Method: ```void addPulseRight()```
+This method adds a pulse to the right motor counter.
+#### Method: ```void subtractPulseRight()```
+This method removes a pulse from the right motor counter.
+#### Method: ```void startMeasureLeft()```
+This method resets the left motor counter.
+#### Method: ```void startMeasureRight()```
+This method resets the right motor counter.
+#### Method: ```long getDistanceLeft()```
+This method returns the distance the left motor has traveled.
+#### Method: ```long getDistanceRight()```
+This method returns the distance the right motor has traveled.
+#### Method: ```int getAngleLeft()```
+This method returns the absolute unit of the angled turned.
 
 ***
 ## Heartbeat.h
@@ -48,10 +48,10 @@ This function returns the absolute unit of the angled turned.
 This class controls if the vehicle is connected with Bluetooth or not.
 #### Constructor: ```Heartbeat(int timeout)```
 The constructor initiates how long time there will be before the mower timeout.
-#### Function: ```void beat()```
-This function saves the time since last beat.
-#### Function: ```bool isTimeout()```
-This function returns true if there's too long since the last beat.
+#### Method: ```void beat()```
+This method saves the time since last beat.
+#### Method: ```bool isTimeout()```
+This method returns true if there's too long since the last beat.
 
 ***
 ## LedRing.h
@@ -59,11 +59,11 @@ This function returns true if there's too long since the last beat.
 This class controls the led ring ontop of the vehicle.
 #### Constructor: ```LedRing(MeRGBLed* led)```
 This constructor initiates the led pin and gets the number of LEDs from the MeRGBLed class object.
-#### Function: ```void colorLoop(int r,int g,int b)```
-This function makes a color loop from the RBG inputs.
-#### Function: ```void fullCircle(int r,int g,int b)```
-This function colors the whole circle with the RGB inputs.
-#### Function: ```void startUpBlink(int r,int g,int b)```
+#### Method: ```void colorLoop(int r,int g,int b)```
+This method makes a color loop from the RBG inputs.
+#### Method: ```void fullCircle(int r,int g,int b)```
+This method colors the whole circle with the RGB inputs.
+#### Method: ```void startUpBlink(int r,int g,int b)```
 
 ***
 ## Motor.h
@@ -71,16 +71,16 @@ This function colors the whole circle with the RGB inputs.
 This class controls the motors.
 #### Constructor: ```Motor(int pwmMotor1, int dir_M1_1, int dir_M1_2, int pwmMotor2, int dir_M2_1, int dir_M2_2)```
 This initiate the motors.
-#### Function: ```void break()```
-This function stop the engine.
-#### Function: ```void moveSpeed(int moveSpeed)```
-This function sets the motorspeed from the input(0-255).
-#### Function: ```void turnLeft(int moveSpeed)```
-This function turn the vehicle left.
-#### Function: ```void turnRight(int moveSpeed)```
-This function turn the vehicle right.
-#### Function: ```int turnAngle(int minAngle,int maxAngle)```
-This function returns a random angle between the inputs minAngle & maxAngle.
+#### Method: ```void break()```
+This method stop the engine.
+#### Method: ```void moveSpeed(int moveSpeed)```
+This method sets the motorspeed from the input(0-255).
+#### Method: ```void turnLeft(int moveSpeed)```
+This method turn the vehicle left.
+#### Method: ```void turnRight(int moveSpeed)```
+This method turn the vehicle right.
+#### Method: ```int turnAngle(int minAngle,int maxAngle)```
+This method returns a random angle between the inputs minAngle & maxAngle.
 
 ***
 ## ManualControl.h
@@ -91,7 +91,7 @@ This file controls Bluetooth and Serial communication.
 - heartBeat: bool
 
 This struct is used to keep check on the BT commands
-#### Function: ```void readBT(struct Commands *command, MeBluetooth *bluetooth)``` 
-This function reads the BT module and handles the inputs with the struct Commands.
-#### Function: ```void sendToRbp(MeSerial *piSerial, boolean turnLeft, int degree, uint16_t distance, boolean obstacle)```
-This function sends relative data to the raspberry pi.
+#### Method: ```void readBT(struct Commands *command, MeBluetooth *bluetooth)``` 
+This method reads the BT module and handles the inputs with the struct Commands.
+#### Method: ```void sendToRbp(MeSerial *piSerial, boolean turnLeft, int degree, uint16_t distance, boolean obstacle)```
+This method sends relative data to the raspberry pi.
