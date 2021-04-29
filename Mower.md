@@ -29,24 +29,26 @@
 
 
 ## Class: Heartbeat
-#### Constructor: Heartbeat(int);
+#### Constructor: Heartbeat(int timeout);
 #### Function: void activate();
 #### Function: void deactive();
 #### Function: void beat();
 #### Function: bool isTimeout();
 
 ## Class: LedRing
-#### Constructor: LedRing(MeRGBLed*);
-#### Function: void colorLoop(int,int,int);
-#### Function: void fullCircle(int,int,int);
-#### Function: void startUpBlink(int,int,int);
+#### Constructor: LedRing(MeRGBLed* led);
+#### Function: void colorLoop(int r,int g,int b);
+#### Function: void fullCircle(int r,int g,int b);
+#### Function: void startUpBlink(int r,int g,int b);
 
 ## Class: Motor
-#### Constructor: Motor(int, int,int,int,int,int);
+#### Constructor: Motor(int pwmMotor1, int dir_M1_1, int dir_M1_2, int pwmMotor2, int dir_M2_1, int dir_M2_2);
 #### Function: void break();
-#### Function: void moveSpeed(int);
-#### Function: void turnLeft(int);
-#### Function: void turnRight(int);
-#### Function: int turnAngle(int,int);
+#### Function: void moveSpeed(int moveSpeed);
+#### Function: void turnLeft(int moveSpeed);
+#### Function: void turnRight(int moveSpeed);
+#### Function: int turnAngle(int minAngle,int maxAngle);
 
-## Class: manualControl
+## manualControl.h
+#### Function:void readBT(struct Commands *command, MeBluetooth *bluetooth) 
+#### Function: void sendToRbp
