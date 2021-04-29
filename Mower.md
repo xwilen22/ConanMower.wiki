@@ -13,9 +13,12 @@
 ![](https://i.ibb.co/TK7DnhH/mower-state-machine.png)
 
 ![](https://i.ibb.co/CbqL7fN/mower-flowchart.png)
-## Mower
+***
+# Mower
 
-## Class: Encoder
+## Encoder.h
+
+### Class: Encoder
 
 #### Constructor: Encoder();
 
@@ -29,7 +32,7 @@
 
 #### Function: void startMeasureLeft();
 
-#### Function: void StartMeasureRight();
+#### Function: void startMeasureRight();
 
 #### Function: long getDistanceLeft();
 
@@ -37,7 +40,7 @@
 
 #### Function: int getAngleLeft();
 
-
+***
 ## Heartbeat.h
 ### Class: Heartbeat
 #### Constructor: Heartbeat(int timeout);
@@ -46,6 +49,7 @@
 #### Function: void beat();
 #### Function: bool isTimeout();
 
+***
 ## LedRing.h
 ### Class: LedRing
 #### Constructor: LedRing(MeRGBLed* led);
@@ -53,6 +57,7 @@
 #### Function: void fullCircle(int r,int g,int b);
 #### Function: void startUpBlink(int r,int g,int b);
 
+***
 # Motor.h
 ## Class: Motor
 #### Constructor: Motor(int pwmMotor1, int dir_M1_1, int dir_M1_2, int pwmMotor2, int dir_M2_1, int dir_M2_2);
@@ -62,6 +67,7 @@
 #### Function: void turnRight(int moveSpeed);
 #### Function: int turnAngle(int minAngle,int maxAngle);
 
+***
 ## ManualControl.h
 #### struct Commands
 - type: unsigned char
