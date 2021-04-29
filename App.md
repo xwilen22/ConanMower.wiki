@@ -18,7 +18,7 @@ Sets up the navigation by referencing the navigation graph
 Sets up the navigation by referencing the navigation graph
 
 ***
-# Blueetooth (Comm w/ Arduino)
+# Bluetooth (Comm w/ Arduino)
 
 ## BluetoothConnectionHandler.kt
 
