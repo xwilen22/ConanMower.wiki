@@ -1,11 +1,11 @@
 
 
 ## Table of Contents
-* [Encoder.h](https://github.com/xwilen22/ConanMower/wiki/Mower#Encoder.h)
-* [Heartbeat.h](https://github.com/xwilen22/ConanMower/wiki/Mower#Hearbeat.h)
-* [LedRing.h](https://github.com/xwilen22/ConanMower/wiki/Mower#LedRing.h)
-* [Motor.h](https://github.com/xwilen22/ConanMower/wiki/Mower#Motor.h)
-* [ManualControl](https://github.com/xwilen22/ConanMower/wiki/Mower#ManualControl.h)
+* [Encoder.h](https://github.com/xwilen22/ConanMower/wiki/Mower#Encoderh)
+* [Heartbeat.h](https://github.com/xwilen22/ConanMower/wiki/Mower#Hearbeath)
+* [LedRing.h](https://github.com/xwilen22/ConanMower/wiki/Mower#LedRingh)
+* [Motor.h](https://github.com/xwilen22/ConanMower/wiki/Mower#Motorh)
+* [ManualControl](https://github.com/xwilen22/ConanMower/wiki/Mower#ManualControlh)
 
 
 # Pics
