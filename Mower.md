@@ -8,7 +8,7 @@
 * [ManualControl](https://github.com/xwilen22/ConanMower/wiki/Mower#ManualControl.h)
 
 
-## Pics
+# Pics
 ![](https://i.ibb.co/TK7DnhH/mower-state-machine.png)
 
 ![](https://i.ibb.co/CbqL7fN/mower-flowchart.png)
