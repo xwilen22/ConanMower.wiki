@@ -7,6 +7,8 @@
 * [Motor.h](https://github.com/xwilen22/ConanMower/wiki/Mower#Motorh)
 * [ManualControl](https://github.com/xwilen22/ConanMower/wiki/Mower#ManualControlh)
 
+***
+
 
 # Pics
 ![](https://i.ibb.co/TK7DnhH/mower-state-machine.png)
@@ -87,6 +89,7 @@ This file controls Bluetooth and Serial communication.
 - type: unsigned char
 - command: unsigned char
 - heartBeat: bool
+
 This struct is used to keep check on the BT commands
 #### Function:void readBT(struct Commands *command, MeBluetooth *bluetooth) 
 This function reads the BT module and handles the inputs with the struct Commands.
