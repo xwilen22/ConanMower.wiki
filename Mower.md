@@ -3,8 +3,8 @@
 ![](https://i.ibb.co/41D2vV6/Blank-diagram-Algorithm-flowchart-example-1.png)
 
 ## Table of Contents
-* [Mower](https://github.com/xwilen22/ConanMower/wiki/Backend#Mower)
-* [Class: Encoder](https://github.com/xwilen22/ConanMower/wiki/Backend#Class:-Encoder)
+* [Mower](https://github.com/xwilen22/ConanMower/wiki/Mower#Mower)
+* [Class: Encoder](https://github.com/xwilen22/ConanMower/wiki/Mower#Class:-Encoder)
 ## Mower
 
 ## Class: Encoder
