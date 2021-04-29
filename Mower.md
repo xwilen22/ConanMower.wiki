@@ -1,12 +1,11 @@
 
 
 ## Table of Contents
-* [Mower](https://github.com/xwilen22/ConanMower/wiki/Mower#Mower)
-* [Class: Encoder](https://github.com/xwilen22/ConanMower/wiki/Mower#Class-Encoder)
-* [Heartbeat](https://github.com/xwilen22/ConanMower/wiki/Mower#Class-Heartbeat)
-* [LedRing](https://github.com/xwilen22/ConanMower/wiki/Mower#Class-LedRing)
-* [Motor](https://github.com/xwilen22/ConanMower/wiki/Mower#Class-Motor)
-* [ManualControl](https://github.com/xwilen22/ConanMower/wiki/Mower#ManualControlh)
+* [Encoder.h](https://github.com/xwilen22/ConanMower/wiki/Mower#Encoder.h)
+* [Heartbeat.h](https://github.com/xwilen22/ConanMower/wiki/Mower#Hearbeat.h)
+* [LedRing.h](https://github.com/xwilen22/ConanMower/wiki/Mower#LedRing.h)
+* [Motor.h](https://github.com/xwilen22/ConanMower/wiki/Mower#Motor.h)
+* [ManualControl](https://github.com/xwilen22/ConanMower/wiki/Mower#ManualControl.h)
 
 
 ## Pics
@@ -58,8 +57,8 @@
 #### Function: void startUpBlink(int r,int g,int b);
 
 ***
-# Motor.h
-## Class: Motor
+## Motor.h
+### Class: Motor
 #### Constructor: Motor(int pwmMotor1, int dir_M1_1, int dir_M1_2, int pwmMotor2, int dir_M2_1, int dir_M2_2);
 #### Function: void break();
 #### Function: void moveSpeed(int moveSpeed);
