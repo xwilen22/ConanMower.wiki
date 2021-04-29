@@ -28,10 +28,10 @@ This class contains all of the attributes used to store data in the TraveledPath
 - endedByBorder: Bool
 - endTime: Datetime
 
-#### Method: Constructor (currentAngle, traveledDistance, endedByBorder)
+#### Method: ```Constructor (currentAngle, traveledDistance, endedByBorder)```
 The constructor assigns each attribute with the input parameters sent from the mower. The current date time is also generated here.
 
-#### Method: getDictionary()
+#### Method: ```getDictionary()```
 This function returns a dictionary consisting of each attribute used in the traveled path document in the database.
 
 ***
@@ -41,23 +41,23 @@ Handles everything related to the database
 ### Class: TraveledPathSettings
 This class is used as a setup-class to store attributes connecting to the TraveledPath document in the Cloud Firestore database. 
 
-#### Method: Constructor()
+#### Method: ```Constructor()```
 The constructor provides the collection and document names to the attributes.
 
-#### Method: getCollectionName()
+#### Method: ```getCollectionName()```
 Fetches the name of the TraveledPaths collection used in the database. This collection contains the document "TraveledPath".
 
-#### Method: getDocumentName()
+#### Method: ```getDocumentName()```
 Fetches the name of the TraveledPath document used in the database. This is where the data is found.
 
 ***
 ### Class: FirebaseClient
 This class handles the connection and each call to and from the database.
 
-#### Method: Constructor(dataSettings)
+#### Method: ```Constructor(dataSettings)```
 The constructor establishes a connection to the database and assigns an attribute for each document used from the database. Right now, it's just the TraveledPath document.
 
-#### Method: InsertItem(documentDictionary)
+#### Method: ```InsertItem(documentDictionary)```
 This function is used to insert an item into the database.
 
 ***
@@ -66,13 +66,13 @@ Handles everything related to the serial port used in connection to the Arduino.
 
 ### Class: SerialConnection
 
-#### Method: Constructor(serialPortString)
+#### Method: ```Constructor(serialPortString)```
 returns an initialized object to a specific port specified as parameter.
 
-#### Method: getObjectOnRecieve()
+#### Method: ```getObjectOnRecieve()```
 returns the 5 incoming bytes from the serial port specified in the connection.
 
-#### Method: getDataClass(retrievedByteList)
+#### Method: ```getDataClass(retrievedByteList)```
 This method takes the bytearray sent from the arduino, parses it, and returns the correct attributes as a dictionary.
 
 ***
