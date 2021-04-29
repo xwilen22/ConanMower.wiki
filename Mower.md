@@ -5,7 +5,7 @@
 * [Heartbeat.h](https://github.com/xwilen22/ConanMower/wiki/Mower#Hearbeath)
 * [LedRing.h](https://github.com/xwilen22/ConanMower/wiki/Mower#LedRingh)
 * [Motor.h](https://github.com/xwilen22/ConanMower/wiki/Mower#Motorh)
-* [ManualControl](https://github.com/xwilen22/ConanMower/wiki/Mower#ManualControlh)
+* [ManualControl.h](https://github.com/xwilen22/ConanMower/wiki/Mower#ManualControlh)
 
 ***
 
