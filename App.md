@@ -1,7 +1,7 @@
-## Table of Contents
-* [UI/UX (Frontend)](https://github.com/xwilen22/ConanMower/wiki/App#UI/UX (Frontend))
-* [Bluetooth (Comm w/ Arduino)](https://github.com/xwilen22/ConanMower/wiki/App#Bluetooth (Comm w/ Arduino))
-* [Database/Firestore](https://github.com/xwilen22/ConanMower/wiki/App#Database/Firestore)
+# Table of Contents
+* [UI/UX (Frontend)](https://github.com/xwilen22/ConanMower/wiki/App#uiux-frontend)
+* [Bluetooth (Comm w/ Arduino)](https://github.com/xwilen22/ConanMower/wiki/App#bluetooth-comm-w-arduino)
+* [Database/Firestore](https://github.com/xwilen22/ConanMower/wiki/App#databasefirestore)
 
 
 # UI/UX (Frontend)
