@@ -18,26 +18,27 @@
 ## Encoder.h
 
 ### Class: Encoder
-
+This class keeps track of the motors movement.
 #### Constructor: Encoder();
-
+This constructor resets the motors position.
 #### Function: void addPulseLeft();
-
+This function adds a pulse to the left motor counter.
 #### Function: void subtractPulseLeft();
-
+This function removes a pulse from the left motor counter.
 #### Function: void addPulseRight();
-
+This function adds a pulse to the right motor counter.
 #### Function: void subtractPulseRight();
-
+This function removes a pulse from the right motor counter.
 #### Function: void startMeasureLeft();
-
+This function resets the left motor counter.
 #### Function: void startMeasureRight();
-
+This function resets the right motor counter.
 #### Function: long getDistanceLeft();
-
+This function returns the distance the left motor has traveled.
 #### Function: long getDistanceRight();
-
+This function returns the distance the right motor has traveled.
 #### Function: int getAngleLeft();
+This function returns the absolute unit of the angled turned.
 
 ***
 ## Heartbeat.h
