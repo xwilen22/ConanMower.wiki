@@ -6,7 +6,7 @@
 * [Heartbeat](https://github.com/xwilen22/ConanMower/wiki/Mower#Class-Heartbeat)
 * [LedRing](https://github.com/xwilen22/ConanMower/wiki/Mower#Class-LedRing)
 * [Motor](https://github.com/xwilen22/ConanMower/wiki/Mower#Class-Motor)
-* [ManualControl](https://github.com/xwilen22/ConanMower/wiki/Mower#ManualControl.h)
+* [ManualControl](https://github.com/xwilen22/ConanMower/wiki/Mower#ManualControlh)
 
 
 ## Pics
