@@ -1,6 +1,7 @@
 
 
 ## Table of Contents
+* [Figures](https://github.com/xwilen22/ConanMower/wiki/Mower#Figures)
 * [Encoder.h](https://github.com/xwilen22/ConanMower/wiki/Mower#Encoderh)
 * [Heartbeat.h](https://github.com/xwilen22/ConanMower/wiki/Mower#Hearbeath)
 * [LedRing.h](https://github.com/xwilen22/ConanMower/wiki/Mower#LedRingh)
