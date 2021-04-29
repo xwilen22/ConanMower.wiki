@@ -4,7 +4,7 @@
 
 ## Table of Contents
 * [Mower](https://github.com/xwilen22/ConanMower/wiki/Mower#Mower)
-* [Class: Encoder](https://github.com/xwilen22/ConanMower/wiki/Mower#Class:-Encoder)
+* [Class: Encoder](https://github.com/xwilen22/ConanMower/wiki/Mower#Class-Encoder)
 ## Mower
 
 ## Class: Encoder
