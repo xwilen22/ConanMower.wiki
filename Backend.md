@@ -1,13 +1,13 @@
 Purpose of the Backend is to parse positional data sent from the mower to a database accessible by the application. Additional task is to provide a graphical interface of the Mower path.
 
-## Table of Contents
+# Table of Contents
 * [Database](https://github.com/xwilen22/ConanMower/wiki/Backend#database)
 * [Mower > Backend](https://github.com/xwilen22/ConanMower/wiki/Backend#protocol-mower--backend)
 * [Interface]()
 
-## Database
+# Database
 Consists only of one entity.
-### TraveledPath
+## TraveledPath
 Represents the traveled path.
 
 ![ER-Diagram for Mower database](https://i.ibb.co/jTqbGSP/Traveled-Path-Diagram.png)
