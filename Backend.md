@@ -36,8 +36,7 @@ The constructor assigns each attribute with the input parameters sent from the m
 #### Method: ```getDictionary()```
 This function returns a dictionary consisting of each attribute used in the traveled path document in the database.
 
-***
-# Database
+
 ## firebaseClient.py
 Handles everything related to the database
 
