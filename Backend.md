@@ -6,7 +6,7 @@ Purpose of the Backend is to parse positional data sent from the mower to a data
 * [Interface]()
 
 # Database
-Consists only of one entity.
+Contains one entity which represents the traveled path of the Mower.
 ## TraveledPath
 Represents the traveled path.
 
@@ -104,5 +104,5 @@ How data is defined and sent on communication between the Mower and the Backend
 ### Order of data
 **Angle - Distance - Stopped**
 
-## Interface
-Retrieves and parses data from Mower via serial port
+# Interface
+Graphical user interface. A web based interface containing a map visualizing the path of the Mower during autonomous mode.
