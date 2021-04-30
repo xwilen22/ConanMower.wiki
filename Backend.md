@@ -5,6 +5,7 @@ Purpose of the Backend is to parse positional data sent from the mower to a data
 * [Mower > Backend](https://github.com/xwilen22/ConanMower/wiki/Backend#protocol-mower--backend)
 * [Interface]()
 
+***
 # Database
 Contains one entity which represents the traveled path of the Mower.
 ## TraveledPath
@@ -36,6 +37,7 @@ The constructor assigns each attribute with the input parameters sent from the m
 This function returns a dictionary consisting of each attribute used in the traveled path document in the database.
 
 ***
+# Database
 ## firebaseClient.py
 Handles everything related to the database
 
@@ -51,7 +53,7 @@ Fetches the name of the TraveledPaths collection used in the database. This coll
 #### Method: ```getDocumentName()```
 Fetches the name of the TraveledPath document used in the database. This is where the data is found.
 
-***
+
 ### Class: FirebaseClient
 This class handles the connection and each call to and from the database.
 
@@ -79,7 +81,7 @@ returns the 5 incoming bytes from the serial port specified in the connection.
 #### Method: ```getDataClass(retrievedByteList)```
 This method takes the bytearray sent from the arduino, parses it, and returns the correct attributes as a dictionary.
 
-***
+
 ## Protocol: Mower › Backend
 
 How data is defined and sent on communication between the Mower and the Backend
@@ -104,5 +106,6 @@ How data is defined and sent on communication between the Mower and the Backend
 ### Order of data
 **Angle - Distance - Stopped**
 
+***
 # Interface
 Graphical user interface. A web based interface containing a map visualizing the path of the Mower during autonomous mode.
