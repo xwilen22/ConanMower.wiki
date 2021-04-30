@@ -40,18 +40,6 @@ This function returns a dictionary consisting of each attribute used in the trav
 ## firebaseClient.py
 Handles everything related to the database
 
-### Class: TraveledPathSettings
-This class is used as a setup-class to store attributes connecting to the TraveledPath document in the Cloud Firestore database. 
-
-#### Method: ```Constructor()```
-The constructor provides the collection and document names to the attributes.
-
-#### Method: ```getCollectionName()```
-Fetches the name of the TraveledPaths collection used in the database. This collection contains the document "TraveledPath".
-
-#### Method: ```getDocumentName()```
-Fetches the name of the TraveledPath document used in the database. This is where the data is found.
-
 
 ### Class: FirebaseClient
 This class handles the connection and each call to and from the database.
