@@ -1,8 +1,9 @@
-Purpose of the Backend is to parse positional data sent from the mower to a database accessible by the application
+Purpose of the Backend is to parse positional data sent from the mower to a database accessible by the application. Additional task is to provide a graphical interface of the Mower path.
 
 ## Table of Contents
 * [Database](https://github.com/xwilen22/ConanMower/wiki/Backend#database)
 * [Mower > Backend](https://github.com/xwilen22/ConanMower/wiki/Backend#protocol-mower--backend)
+* [Interface]()
 
 ## Database
 Consists only of one entity.
@@ -61,6 +62,9 @@ The constructor establishes a connection to the database and assigns an attribut
 This function is used to insert an item into the database.
 
 ***
+# Mower › Backend
+How the Mower communicates with the Backend
+
 ## mowerSerialiser.py
 Handles everything related to the serial port used in connection to the Arduino.
 
@@ -100,5 +104,5 @@ How data is defined and sent on communication between the Mower and the Backend
 ### Order of data
 **Angle - Distance - Stopped**
 
-## mowerSerializer.py
+## Interface
 Retrieves and parses data from Mower via serial port
