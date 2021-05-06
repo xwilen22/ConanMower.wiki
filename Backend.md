@@ -101,7 +101,7 @@ How data is defined and sent on communication between the Mower and the Backend
 1. SessionFlag - Integer
 
 ### Order of data
-**Angle - Distance - Stopped**
+**Angle - Distance - Stopped - SessionFlag**
 
 ***
 # Interface
