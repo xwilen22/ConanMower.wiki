@@ -77,5 +77,5 @@ Java data class that contains all of the attributes used to get data from Travel
 * StoppedByObstacle: Int
 * traveledDistance: Int
 
-### Function #1
---- insert text here ---
+### readDataFromRealtimeDatabase ()
+valueEventListener object that listens for data from database and puts data into a global list
