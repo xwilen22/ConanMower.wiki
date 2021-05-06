@@ -23,6 +23,15 @@ Sets up the navigation by referencing the navigation graph
 ### Method: ```setUpNavigationButtons()```
 Sets up the navigation by referencing the navigation graph
 
+### readDataFromRealtimeDatabase ()
+valueEventListener object that listens for data from database.
+
+**onDataChange(data)**
+if data exist it puts data into a global list, data changes every time new data comes into database. 
+
+**onCancelled(DatabaseError)**
+when it cannot read from database because of some type of error.
+
 ***
 # Bluetooth (Comm w/ Arduino)
 
@@ -76,12 +85,3 @@ Java data class that contains all of the attributes used to get data from Travel
 * currentAngle: Int
 * StoppedByObstacle: Int
 * traveledDistance: Int
-
-### readDataFromRealtimeDatabase ()
-valueEventListener object that listens for data from database.
-
-**onDataChange(data)**
-if data exist it puts data into a global list, data changes every time new data comes into database. 
-
-**onCancelled(DatabaseError)**
-when it cannot read from database because of some type of error.
