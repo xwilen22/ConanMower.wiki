@@ -88,7 +88,11 @@ How data is defined and sent on communication between the Mower and the Backend
 
 **Stopped because of obstacle**
 * Size: 1 Byte
-1. Stopped because of obstacle - Boolean
+1. Stopped because of obstacle - Integer
+
+**Check if mower just started with SessionFlag**
+* Size: 1 Byte
+1. SessionFlag - Integer
 
 ### Order of data
 **Angle - Distance - Stopped**
