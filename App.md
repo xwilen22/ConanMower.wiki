@@ -78,4 +78,10 @@ Java data class that contains all of the attributes used to get data from Travel
 * traveledDistance: Int
 
 ### readDataFromRealtimeDatabase ()
-valueEventListener object that listens for data from database and puts data into a global list
+valueEventListener object that listens for data from database
+
+onDataChange(snapshot: DataSnapshot)
+if snapshot of data exist it puts data into a global list, data changes every time new data comes into database.
+
+onCancelled(error: DatabaseError)
+when it cannot read from database because of some type of error.
