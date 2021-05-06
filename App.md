@@ -70,7 +70,7 @@ Responsible for prompting the user to turn on bluetooth on the device.
 
 ***
 # Database/Firestore 
-## Class #1
+## TraveledPath
 --- insert functions here ---
 
 ### Function #1
