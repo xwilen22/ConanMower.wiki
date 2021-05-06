@@ -71,7 +71,11 @@ Responsible for prompting the user to turn on bluetooth on the device.
 ***
 # Database/Firestore 
 ## TraveledPath
---- insert functions here ---
+Data class that contains all of the attributes used to get data from TraveledPath document in the database, The data attributes are:
+* endTime: String
+* currentAngle: Int
+* StoppedByObstacle: Int
+* traveledDistance: Int
 
 ### Function #1
 --- insert text here ---
