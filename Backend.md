@@ -50,6 +50,12 @@ The constructor establishes a connection to the database and assigns an attribut
 #### Method: ```InsertItem(documentDictionary)```
 This function is used to insert an item into the database.
 
+#### Method: ````getSession(buffer)````
+Returns a flag from the mower to check if the mower just started a new session.
+
+#### Method: ````checkIfNewSession(session)````
+## This function checks if the mower just started a new session. If it did, a new session key is generated.
+
 ***
 # Mower › Backend
 How the Mower communicates with the Backend
