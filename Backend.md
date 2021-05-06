@@ -54,7 +54,10 @@ This function is used to insert an item into the database.
 Returns a flag from the mower to check if the mower just started a new session.
 
 #### Method: ````checkIfNewSession(session)````
-## This function checks if the mower just started a new session. If it did, a new session key is generated.
+This function checks if the mower just started a new session. If it did, a new session key is generated.
+
+#### Method: ````getLatestSessionChildren()````
+Retrieves the newest session event children from database
 
 ***
 # Mower › Backend
