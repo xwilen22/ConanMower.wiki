@@ -23,7 +23,7 @@ Sets up the navigation by referencing the navigation graph
 ### Method: ```setUpNavigationButtons()```
 Sets up the navigation by referencing the navigation graph
 
-### readDataFromRealtimeDatabase ()
+### Method: ```readDataFromRealtimeDatabase()```
 valueEventListener object that listens for data from database.
 
 **onDataChange(data)**
