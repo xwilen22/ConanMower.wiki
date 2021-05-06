@@ -41,7 +41,8 @@ This method returns the distance the left motor has traveled.
 This method returns the distance the right motor has traveled.
 #### Method: ```int getAngleLeft()```
 This method returns the absolute unit of the angled turned.
-
+#### Method: ```int getAngleRight()```
+This method returns the absolute unit of the angled turned.
 ***
 ## Heartbeat.h
 ### Class: Heartbeat
