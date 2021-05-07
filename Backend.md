@@ -108,4 +108,6 @@ How data is defined and sent on communication between the Mower and the Backend
 
 ***
 # Interface
-Graphical user interface. A web based interface containing a map visualizing the path of the Mower during autonomous mode.
+Graphical user interface. A web based interface containing a map visualizing the path of the Mower during autonomous mode. It uses Bottle as its engine.
+
+
