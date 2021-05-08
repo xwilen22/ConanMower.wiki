@@ -47,7 +47,7 @@ This class handles the connection and each call to and from the database.
 #### Method: ```Constructor(dataSettings)```
 The constructor establishes a connection to the database and assigns an attribute for each document used from the database. Right now, it's just the TraveledPath document.
 
-#### Method: ```InsertItem(documentDictionary)```
+#### Method: ```insertItem(documentDictionary)```
 This function is used to insert an item into the database.
 
 #### Method: ````getSession(buffer)````
