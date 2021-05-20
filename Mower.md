@@ -11,7 +11,7 @@
 ***
 
 # Figures
-![](https://i.ibb.co/TK7DnhH/mower-state-machine.png) {:height="50%" width="50%"}
+![](https://i.ibb.co/TK7DnhH/mower-state-machine.png width="200")
 
 
 
