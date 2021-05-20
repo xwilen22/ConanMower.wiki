@@ -18,7 +18,7 @@ When pressing button app tries to reconnect to bluetooth.
 
 ### Method: ```setUpDriveButtons()```
 Sets up the bluetooth button by referencing the XML id forward_button, reverse_button, left_button, right_button.
-When pressing buttons sends drive instructions to mower via bluetooth.
+When pressing buttons app sends drive instructions to mower via bluetooth.
 
 ### Method: ```changeBluetoothConnectionUi()```
 Updates UI to indicated if bluetooth is found, not found, or searching.
