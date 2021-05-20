@@ -45,8 +45,12 @@ Checks if Bluetooth LE is supporeted, if user gets notifed and then gets popped 
 Fragment for choosing which session to show the traveled path for.
 
 **ViewModel: PathViewModel**
+
 ### Method: ```setUpNavigationButtons()```
 Sets up the navigation by referencing the navigation graph
+
+### Method: ```initiateSessionSpinner()```
+Sets up the spinner and populate it with the sessions from the database
 
 ### Method: ```readDataFromRealtimeDatabase()```
 valueEventListener object that listens for data from database.
