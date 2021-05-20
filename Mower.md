@@ -11,11 +11,11 @@
 ***
 
 # Figures
-![](https://i.ibb.co/TK7DnhH/mower-state-machine.png)
+<img width="50%" alt="" src="https://i.ibb.co/TK7DnhH/mower-state-machine.png">
 
-<img width="50%" alt="portfolio_view" src="https://i.ibb.co/TK7DnhH/mower-state-machine.png">
 
-![](https://i.ibb.co/CbqL7fN/mower-flowchart.png)
+<img width="50%" alt="" src="https://i.ibb.co/CbqL7fN/mower-flowchart.png">
+
 ***
 # Mower
 
