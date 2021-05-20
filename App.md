@@ -3,9 +3,9 @@
 * [Bluetooth (Comm w/ Arduino)](https://github.com/xwilen22/ConanMower/wiki/App#bluetooth-comm-w-arduino)
 * [Database/Firestore](https://github.com/xwilen22/ConanMower/wiki/App#databasefirestore)
 
-
-# UI/UX (Frontend)
+# UI/UX 
 ![UI/UX Mockup](https://i.ibb.co/S5MJBr1/Conan-Mockup.png)
+# Activities/Fragments (UI/UX)
 ## AutoFragment.kt
 Fragment for automatic driving of the mower
 
@@ -31,6 +31,8 @@ if data exist it puts data into a global list, data changes every time new data 
 
 **onCancelled(DatabaseError)**
 when it cannot read from database because of some type of error.
+
+# Views/ViewModels (UI/UX/Comm w/ app backend)
 
 ***
 # Bluetooth (Comm w/ Arduino)
