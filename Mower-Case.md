@@ -20,7 +20,7 @@ Originally the wheel chafe on the chassi and creates friction. This distance mak
 <img width="50%" alt="" src="https://i.ibb.co/gSjV2jY/Conan-Mower-raspb.png">
 
 The Raspberry Pi Zero is mounted upside down with two m3 hex standoffs and m3 nut. 
-The upside down mounting is needed because the IO pins require space 
+The upside down mounting is needed because the IO pins require space which is utilized under the Pi. 
 
 ### STL-file
 
