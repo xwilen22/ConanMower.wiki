@@ -11,6 +11,7 @@ The enclosure is 3D-printed in PLA. It snaps on to the chassi.
 ## Wheel distance
 <img width="50%" alt="" src="https://i.ibb.co/2j5qwp4/Conan-Mower-v9.png">
 
+Originally the wheel chafe on the chassi and creates friction. This distance makes the wheel sit two millimeters further out on the axis and makes the wheel turn freely without friction.
 
 ### STL-file
 ***
