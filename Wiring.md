@@ -13,5 +13,5 @@
 
 ## Raspberry Pi Zero
 
-![](https://i.ibb.co/880XgD0/rj25.png)
-![](https://i.ibb.co/PxwT1wR/fritzing-wiring-bb.png)
+<img width="50%" alt="" src="https://i.ibb.co/880XgD0/rj25.png">
+<img width="50%" alt="" src="https://i.ibb.co/PxwT1wR/fritzing-wiring-bb.png">
