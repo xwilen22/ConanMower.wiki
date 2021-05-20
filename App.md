@@ -24,6 +24,9 @@ When pressing buttons app sends drive instructions to mower via bluetooth.
 Updates UI to indicated if bluetooth is found, not found, or searching.
 It references XML id anim_bt and bt_indicator.
 
+### Method: ```connectIfNotConnected()```
+Tries to connect to bluetooth if not currently connected
+
 ### Method: ```checkIfBluetoothLESupported()```
 Checks if Bluetooth LE is supporeted, if user gets notifed and then gets popped back to previous fragment.
 
