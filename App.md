@@ -13,6 +13,16 @@ Fragment for automatic driving of the mower
 ### Method: ```setUpNavigationButtons()```
 Sets up the navigation by referencing the navigation graph
 
+
+
+## ManualFragment.kt
+Fragment for driving the mower manually
+
+**ViewModel: BluetoothViewModel**
+
+### Method: ```setUpNavigationButtons()```
+Sets up the navigation by referencing the navigation graph
+
 ### Method: ```setUpBluetoothButton()```
 Sets up the Bluetooth button by referencing the XML id bt_connect.
 When pressing button app tries to reconnect to bluetooth.
@@ -30,14 +40,6 @@ Tries to connect to Bluetooth if not currently connected.
 
 ### Method: ```checkIfBluetoothLESupported()```
 Checks if Bluetooth LE is supporeted, if user gets notifed and then gets popped back to previous fragment.
-
-## ManualFragment.kt
-Fragment for driving the mower manually
-
-**ViewModel: BluetoothViewModel**
-
-### Method: ```setUpNavigationButtons()```
-Sets up the navigation by referencing the navigation graph
 
 ## PathFragment.kt
 Fragment for choosing which session to show the traveled path for.
