@@ -41,6 +41,7 @@ Sets up the navigation by referencing the navigation graph
 
 ## PathFragment.kt
 Fragment for choosing which session to show the traveled path for.
+
 **ViewModel: PathViewModel**
 ### Method: ```setUpNavigationButtons()```
 Sets up the navigation by referencing the navigation graph
