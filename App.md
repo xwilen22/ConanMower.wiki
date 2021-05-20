@@ -6,8 +6,8 @@
 # UI/UX (Frontend)
 ![UI/UX Mockup](https://i.ibb.co/S5MJBr1/Conan-Mockup.png)
 ## AutoFragment.kt
-### ViewModel: None
 Fragment for automatic driving of the mower
+**ViewModel: None**
 
 ### Method: ```setUpNavigationButtons()```
 Sets up the navigation by referencing the navigation graph
@@ -38,7 +38,8 @@ Fragment for driving the mower manually
 Sets up the navigation by referencing the navigation graph
 
 ## PathFragment.kt
-### ViewModel: PathViewModel
+Fragment for choosing which session to show the traveled path for.
+**ViewModel: PathViewModel**
 ### Method: ```setUpNavigationButtons()```
 Sets up the navigation by referencing the navigation graph
 
