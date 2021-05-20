@@ -12,6 +12,21 @@ Fragment for automatic driving of the mower
 ### Method: ```setUpNavigationButtons()```
 Sets up the navigation by referencing the navigation graph
 
+### Method: ```setUpBluetoothButton()```
+Sets up the bluetooth button by referencing the XML id bt_connect.
+When pressing button app tries to reconnect to bluetooth.
+
+### Method: ```setUpDriveButtons()```
+Sets up the bluetooth button by referencing the XML id forward_button, reverse_button, left_button, right_button.
+When pressing buttons sends drive instructions to mower via bluetooth.
+
+### Method: ```changeBluetoothConnectionUi()```
+Updates UI to indicated if bluetooth is found, not found, or searching.
+It references XML id anim_bt and bt_indicator.
+
+### Method: ```checkIfBluetoothLESupported()```
+Checks if Bluetooth LE is supporeted, if user gets notifed and then gets popped back to previous fragment.
+
 ## ManualFragment.kt
 Fragment for driving the mower manually
 
