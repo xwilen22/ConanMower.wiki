@@ -19,7 +19,8 @@ Originally the wheel chafe on the chassi and creates friction. This distance mak
 ## Raspberry Pi Zero holder
 <img width="50%" alt="" src="https://i.ibb.co/gSjV2jY/Conan-Mower-raspb.png">
 
-The Raspberry Pi Zero is mounted with two m3 hex standoffs and m3 nut. 
+The Raspberry Pi Zero is mounted upside down with two m3 hex standoffs and m3 nut. 
+The upside down mounting is needed because the IO pins require space 
 
 ### STL-file
 
