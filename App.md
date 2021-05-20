@@ -13,19 +13,19 @@ Fragment for automatic driving of the mower
 Sets up the navigation by referencing the navigation graph
 
 ### Method: ```setUpBluetoothButton()```
-Sets up the bluetooth button by referencing the XML id bt_connect.
+Sets up the Bluetooth button by referencing the XML id bt_connect.
 When pressing button app tries to reconnect to bluetooth.
 
 ### Method: ```setUpDriveButtons()```
-Sets up the bluetooth button by referencing the XML id forward_button, reverse_button, left_button, right_button.
-When pressing buttons app sends drive instructions to mower via bluetooth.
+Sets up the Bluetooth button by referencing the XML id forward_button, reverse_button, left_button, right_button.
+When pressing buttons app sends drive instructions to mower via Bluetooth.
 
 ### Method: ```changeBluetoothConnectionUi()```
 Updates UI to indicated if bluetooth is found, not found, or searching.
 It references XML id anim_bt and bt_indicator.
 
 ### Method: ```connectIfNotConnected()```
-Tries to connect to bluetooth if not currently connected
+Tries to connect to Bluetooth if not currently connected.
 
 ### Method: ```checkIfBluetoothLESupported()```
 Checks if Bluetooth LE is supporeted, if user gets notifed and then gets popped back to previous fragment.
