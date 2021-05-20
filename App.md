@@ -7,6 +7,7 @@
 ![UI/UX Mockup](https://i.ibb.co/S5MJBr1/Conan-Mockup.png)
 ## AutoFragment.kt
 Fragment for automatic driving of the mower
+
 **ViewModel: None**
 
 ### Method: ```setUpNavigationButtons()```
@@ -31,8 +32,9 @@ Tries to connect to Bluetooth if not currently connected.
 Checks if Bluetooth LE is supporeted, if user gets notifed and then gets popped back to previous fragment.
 
 ## ManualFragment.kt
-### ViewModel: BluetoothViewModel
 Fragment for driving the mower manually
+
+**ViewModel: BluetoothViewModel**
 
 ### Method: ```setUpNavigationButtons()```
 Sets up the navigation by referencing the navigation graph
