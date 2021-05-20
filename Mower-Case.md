@@ -2,11 +2,13 @@
 
 ## Enclosure
 
-### RJ-25 ports in mBot Ranger:
+***
+
+## Wheel distance
 
 ***
 
-## Raspberry Pi Zero
+## Raspberry Pi Zero holder
 
 ![]()
 ![]()
