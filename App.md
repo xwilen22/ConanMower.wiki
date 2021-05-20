@@ -3,7 +3,7 @@
 * [Bluetooth (Comm w/ Arduino)](https://github.com/xwilen22/ConanMower/wiki/App#bluetooth-comm-w-arduino)
 * [Database/Firestore](https://github.com/xwilen22/ConanMower/wiki/App#databasefirestore)
 
-# UI/UX 
+# UI/UX (Frontend)
 ![UI/UX Mockup](https://i.ibb.co/S5MJBr1/Conan-Mockup.png)
 # Activities/Fragments (UI/UX)
 ## AutoFragment.kt
