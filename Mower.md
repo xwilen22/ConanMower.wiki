@@ -24,6 +24,10 @@
 
 ### Class: motorEncoder
 This class keeps track of the motors movement.
+```diff
+This class handles the following low-level requirements: 
++ Self-driving
+```
 #### Constructor: ```motorEncoder()```
 This constructor resets the motors position.
 #### Method: ```void addPulseLeft()```
@@ -45,6 +49,10 @@ This method returns the angle turned since "startMeasuring" was called.
 ## Heartbeat.h
 ### Class: Heartbeat
 This class controls if the vehicle is connected with Bluetooth or not.
+```diff
+This class handles the following low-level requirements: 
++ Bluetooth
+```
 #### Constructor: ```Heartbeat(int timeout)```
 The constructor initiates how long time there will be before the mower timeout.
 #### Method: ```void beat()```
@@ -56,6 +64,11 @@ This method returns true if there's too long since the last beat.
 ## LedRing.h
 ### Class: LedRing
 This class controls the led ring ontop of the vehicle.
+```diff
+This class handles the following low-level requirements: 
++ Bluetooth
++ Self-driving
+```
 #### Constructor: ```LedRing(MeRGBLed* led)```
 This constructor initiates the led pin and gets the number of LEDs from the MeRGBLed class object.
 #### Method: ```void colorLoop(int r,int g,int b)```
@@ -68,6 +81,10 @@ This method colors the whole circle with the RGB inputs.
 ## Motor.h
 ### Class: Motor
 This class controls the motors.
+```diff
+This class handles the following low-level requirements: 
++ Self-driving
+```
 #### Constructor: ```Motor(int pwmMotor1, int dir_M1_1, int dir_M1_2, int pwmMotor2, int dir_M2_1, int dir_M2_2)```
 This initiate the motors.
 #### Method: ```void break()```
@@ -84,6 +101,13 @@ This method returns a random angle between the inputs minAngle & maxAngle.
 ***
 ## CommunicationControl.h
 This file controls Bluetooth and Serial communication.
+```diff
+This file handles the following low-level requirements: 
++ Bluetooth
++ Send data to RPI
++ Receive commands of user driving
++ Path history
+```
 #### struct Commands
 - type: unsigned char
 - command: unsigned char
