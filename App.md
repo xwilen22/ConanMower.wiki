@@ -56,6 +56,37 @@ Sets up the navigation by referencing the navigation graph
 ### Method: ```initiateSessionSpinner()```
 Sets up the spinner and populate it with the sessions from the database
 
+***
+
+# ViewModels (Frontend-(App)Backend Comm)
+
+## BluetoothViewModel.kt
+ViewModel for listening to bluetooth changes and communicate these changes to the frontend.
+
+### Method: ```tryToConnectBluetoothToArduino()```
+Tries connects to bluetooth and communicate success status to frontend.
+
+### Method: ```setDirectionOnAction()```
+Set direction depending on action in order to drive the mower.
+
+## DatabaseViewModel.kt
+ViewModel for listening to database changes and communicate these changes to the frontend.
+
+### Method: ```initListenForObstacles()```
+Init a childEventListener object that listens for obstacle data from database. 
+
+**onChildAdded(data)**
+New child has been added, notify frontend if listener is connected
+
+**onCancelled(DatabaseError)**
+when it cannot read from database because of some type of error.
+
+### Method: ```startListenForObstacles()```
+Connects the obstacle listener to the frontend.
+
+### Method: ```stopListenForObstacles()```
+Disconnects the obstacle listener from the frontend.
+
 ### Method: ```readDataFromRealtimeDatabase()```
 valueEventListener object that listens for data from database.
 
