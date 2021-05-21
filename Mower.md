@@ -2,11 +2,11 @@
 
 ## Table of Contents
 * [Figures](https://github.com/xwilen22/ConanMower/wiki/Mower#Figures)
-* [MotorEncoder.h](https://github.com/xwilen22/ConanMower/wiki/Mower#Encoderh)
+* [MotorEncoder.h](https://github.com/xwilen22/ConanMower/wiki/Mower#motorEncoderh)
 * [Heartbeat.h](https://github.com/xwilen22/ConanMower/wiki/Mower#Hearbeath)
 * [LedRing.h](https://github.com/xwilen22/ConanMower/wiki/Mower#LedRingh)
 * [Motor.h](https://github.com/xwilen22/ConanMower/wiki/Mower#Motorh)
-* [CommunicationControl.h](https://github.com/xwilen22/ConanMower/wiki/Mower#ManualControlh)
+* [CommunicationControl.h](https://github.com/xwilen22/ConanMower/wiki/Mower#CommunicationControlh)
 * [mower.ino](https://github.com/xwilen22/ConanMower/wiki/Mower#mowerino)
 
 ***
@@ -96,7 +96,7 @@ This method reads the BT module and handles the inputs with the struct Commands.
 This method sends relative data to the raspberry pi.
 
 *** 
-mower.ino
+## mower.ino
 This is the main file where everything is connected
 ### Method: ```void setState(Commands command)```
 This method controls the changes between the states
