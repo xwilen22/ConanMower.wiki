@@ -1,8 +1,10 @@
-# Our process :godmode:
+# Our process
 **Pre-planning**: A Git repository was created, decisions on what language was going to be used, also about code standards, how documentation was going to be written and the architecture of the system. 
 We then went through the high level requirements and made low level requirements, time estimating them and made a definition of done. 
 
 <img src="https://cdn.discordapp.com/attachments/829706271627935774/845243219059277834/unknown.png">
+
+:godmode:
 
 <img width="49%" alt="" src="https://media.discordapp.net/attachments/826739315286474762/829702511559835658/20210408_145321.jpg">
 
