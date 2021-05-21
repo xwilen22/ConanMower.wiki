@@ -139,7 +139,7 @@ get latest session points from the database.
 #### Method: ```getMinMaxPoints(allPoints)```
 Get the min and max coordinates from the points in a session.
 
-#### Method: ```getMapSizeTuple(allPoints)
+#### Method: ```getMapSizeTuple(allPoints)```
 Get the points with the highest & lowest x/y values, and return an average size for the map as tuple.
 
 #### Method: ```getMapCenterPoint(allPoints, height, width)```
