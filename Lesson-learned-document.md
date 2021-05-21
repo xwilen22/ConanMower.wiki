@@ -1,6 +1,12 @@
 # Our process
 **Pre-planning**: A Git repository was created, decisions on what language was going to be used, also about code standards, how documentation was going to be written and the architecture of the system. 
-We then went through the high level requirements and made low level requirements, time estimating them and made a definition of done. Issues were created from the high level requirements to plan the work, some issues were added later after meetings with the supervisor. Two high level requirements were also added later. 
+We then went through the high level requirements and made low level requirements, time estimating them and made a definition of done. 
+
+![](https://media.discordapp.net/attachments/826739315286474762/829702511559835658/20210408_145321.jpg)
+
+![](https://cdn.discordapp.com/attachments/829706271627935774/829726234170228806/20210408_163502.jpg)
+
+Issues were created from the high level requirements to plan the work, some issues were added later after meetings with the supervisor. Two high level requirements were also added later. 
 Supervisor meeting: Planned a meeting with the supervisor every Thursday 09:00 to report on the state of the project and to ask questions regarding requirements.
 
 **Sprint meetings**: Every Thursday at 9:30, planning a sprint.
