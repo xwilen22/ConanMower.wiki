@@ -49,7 +49,7 @@ Checks if Bluetooth LE is supporeted, if user gets notifed and then gets popped 
 ## PathFragment.kt
 Fragment for choosing which session to show the traveled path for.
 
-**ViewModel: [DataBaseViewModel](https://github.com/xwilen22/ConanMower/wiki/App#bluetoothviewmodel.kt)**
+**ViewModel: [DataBaseViewModel](https://github.com/xwilen22/ConanMower/wiki/App#bluetoothviewmodel-kt)**
 
 ### Method: ```setUpNavigationButtons()```
 Sets up the navigation by referencing the navigation graph
