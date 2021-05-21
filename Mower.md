@@ -2,11 +2,12 @@
 
 ## Table of Contents
 * [Figures](https://github.com/xwilen22/ConanMower/wiki/Mower#Figures)
-* [Encoder.h](https://github.com/xwilen22/ConanMower/wiki/Mower#Encoderh)
+* [MotorEncoder.h](https://github.com/xwilen22/ConanMower/wiki/Mower#Encoderh)
 * [Heartbeat.h](https://github.com/xwilen22/ConanMower/wiki/Mower#Hearbeath)
 * [LedRing.h](https://github.com/xwilen22/ConanMower/wiki/Mower#LedRingh)
 * [Motor.h](https://github.com/xwilen22/ConanMower/wiki/Mower#Motorh)
-* [ManualControl.h](https://github.com/xwilen22/ConanMower/wiki/Mower#ManualControlh)
+* [CommunicationControl.h](https://github.com/xwilen22/ConanMower/wiki/Mower#ManualControlh)
+* [mower.ino](https://github.com/xwilen22/ConanMower/wiki/Mower#mowerino)
 
 ***
 
@@ -19,11 +20,11 @@
 ***
 # Mower
 
-## Encoder.h
+## motorEncoder.h
 
-### Class: Encoder
+### Class: motorEncoder
 This class keeps track of the motors movement.
-#### Constructor: ```Encoder()```
+#### Constructor: ```motorEncoder()```
 This constructor resets the motors position.
 #### Method: ```void addPulseLeft()```
 This method adds a pulse to the left motor counter.
@@ -33,18 +34,13 @@ This method removes a pulse from the left motor counter.
 This method adds a pulse to the right motor counter.
 #### Method: ```void subtractPulseRight()```
 This method removes a pulse from the right motor counter.
-#### Method: ```void startMeasureLeft()```
-This method resets the left motor counter.
-#### Method: ```void startMeasureRight()```
-This method resets the right motor counter.
-#### Method: ```long getDistanceLeft()```
-This method returns the distance the left motor has traveled.
-#### Method: ```long getDistanceRight()```
-This method returns the distance the right motor has traveled.
-#### Method: ```int getAngleLeft()```
-This method returns the absolute unit of the angled turned.
-#### Method: ```int getAngleRight()```
-This method returns the absolute unit of the angled turned.
+#### Method: ```void startMeasuring()```
+This method reset the pulses.
+#### Method: ```int getDistance()```
+This method returns the distance driven since "startMeasuring" was called.
+#### Method: ```int getAngle()```
+This method returns the angle turned since "startMeasuring" was called.
+
 ***
 ## Heartbeat.h
 ### Class: Heartbeat
@@ -86,7 +82,7 @@ This method turn the vehicle right.
 This method returns a random angle between the inputs minAngle & maxAngle.
 
 ***
-## ManualControl.h
+## CommunicationControl.h
 This file controls Bluetooth and Serial communication.
 #### struct Commands
 - type: unsigned char
@@ -98,3 +94,13 @@ This struct is used to keep check on the BT commands
 This method reads the BT module and handles the inputs with the struct Commands.
 #### Method: ```void sendToRbp(MeSerial *piSerial, boolean turnLeft, int degree, uint16_t distance, boolean obstacle)```
 This method sends relative data to the raspberry pi.
+
+*** 
+mower.ino
+This is the main file where everything is connected
+### Method: ```void setState(Commands command)```
+This method controls the changes between the states
+### Method: ```void manualController(char command)``` 
+This method uses the bt commands to manually control the mower
+### Method: ```void autonomusStateMachine()``` 
+This method operates the mower autonomous 
