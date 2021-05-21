@@ -172,6 +172,10 @@ Returns an initial point.
 This function calculates where the new point will be. Returns the new point.
 
 ## mowerMap.js
+```diff
+This class handles the following low-level requirements: 
++ Visualize Mower path
+```
 Javascript file that places points on the map in the user interface.
 
 #### Method: ```placeAllPoints(pointList)```
@@ -187,6 +191,10 @@ Constructs a triangle to represent the mower.
 Get the start coordinate which is the dot in green.
 
 ## refreshUserPage.js
+```diff
+This class handles the following low-level requirements: 
++ Visualize Mower path
+```
 Javascript file used to refresh the page after a set time and display a loading indicator along with a countdown timer.
 
 #### Method: ```refreshPageEvent(event)```
