@@ -1,20 +1,20 @@
 # Our process
-Pre-planning: A Git repository was created, decisions on what language was going to be used, also about code standards, how documentation was going to be written and the architecture of the system. 
+**Pre-planning**: A Git repository was created, decisions on what language was going to be used, also about code standards, how documentation was going to be written and the architecture of the system. 
 We then went through the high level requirements and made low level requirements, time estimating them and made a definition of done. Issues were created from the high level requirements to plan the work, some issues were added later after meetings with the supervisor. Two high level requirements were also added later. 
 Supervisor meeting: Planned a meeting with the supervisor every Thursday 09:00 to report on the state of the project and to ask questions regarding requirements.
 
-Sprint meetings: Every Thursday at 9:30, planning a sprint.
+**Sprint meetings**: Every Thursday at 9:30, planning a sprint.
 
-Sprint standups: In person or on discord to know what everybody is doing.
+**Sprint standups**: In person or on discord to know what everybody is doing.
 Sprint retrospective: Planned for Friday afternoons, the team evaluates what has been done this sprint and closes issues on the board. 
 
-GitHub: All code, scrum boards and Software documentation is hosted on one repository in GitHub. Each component of the project (i.e. backend, application and mower) has its own branch. Larger tasks have their own branch related to which component they belong to.
+**GitHub**: All code, scrum boards and Software documentation is hosted on one repository in GitHub. Each component of the project (i.e. backend, application and mower) has its own branch. Larger tasks have their own branch related to which component they belong to.
 
-Scrum Board: The board is a typical Kanban board with four columns. These are Backlog, To do, In progress and Done.
+**Scrum Board**: The board is a typical Kanban board with four columns. These are Backlog, To do, In progress and Done.
 The Backlog is used to hold low-level requirements which are used as reference to create tasks for To do.
-Each task is labeled by which component it belongs to. When a task is put in the In progress column, one or more developers is assigned to that task. When a task is finished it is put in the Done column. Along with being labeled as done, it is also “closed” and therefore marking it as done for future sprints.
-When a low-level requirement is fulfilled it is also closed.
-GitHub Wiki: Used for documentation, each page explains the part and in that part each component in the project is documented.
+Each task is labeled by which component it belongs to. When a task is put in the In progress column, one or more developers is assigned to that task. When a task is finished it is put in the Done column. Along with being labeled as done, it is also “closed” and therefore marking it as done for future sprints. When a low-level requirement is fulfilled it is also closed.
+
+**GitHub Wiki**: Used for documentation, each page explains the part and in that part each component in the project is documented.
 Lesson learned from our process
 The group learned that the pre-planning phase is important to have a solid foundation on what the scope of the project is and also made it easy for all members with a decided code standard and written documentation. Sprint meetings and retrospectives each Thursday and Friday gave everyone a good idea of what needs to be done and how each task is going. However, when only working two days a week, a lot of time went into the meetings.
 All technical aspects should have been outlined from the start with supporting research. Thereby, minimising the amount technology switches in libraries, cables etc.
