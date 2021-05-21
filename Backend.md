@@ -46,6 +46,7 @@ This function returns a dictionary consisting of each attribute used in the trav
 ```diff
 This class handles the following low-level requirements: 
 + Send data to firebase
++ Path History
 ```
 Handles everything related to the database
 
@@ -123,3 +124,55 @@ How data is defined and sent on communication between the Mower and the Backend
 ***
 # Interface
 Graphical user interface. A web based interface containing a map visualizing the path of the Mower during autonomous mode. It uses Bottle as its engine.
+
+## mapInterface.py
+```diff
+This class handles the following low-level requirements: 
++ Visualize Mower path
++ Path History
+```
+This file is the server running a website for the user to see a map of where the mower has been.
+
+#### Method: ```getCurrentPoints()```
+get latest session points from the database.
+
+#### Method: ```getMinMaxPoints(allPoints)```
+Get the min and max coordinates from the points in a session.
+
+#### Method: ```getMapSizeTuple(allPoints)
+Get the points with the highest & lowest x/y values, and return an average size for the map as tuple.
+
+#### Method: ```getMapCenterPoint(allPoints, height, width)```
+Return centered coordinates of the map. 
+
+#### Method: ```index()```
+Runs when a user enters the home page. Renders the points and map to be correctly placed on the page.
+
+#### Method: ```send_static(filename)```
+When a call is made to a file in the public folder, that file is fetched.
+
+***
+
+## pathSession.py
+```diff
+This class handles the following low-level requirements: 
++ Visualize Mower path
++ Path History
+```
+This file is used to handle sessions. 
+
+### Class: PathSession
+This class handles one session with coordinates used in the map.
+
+#### Constructor()
+Initialize required datatypes used to calculate the path.
+
+#### Method: getFirstPoint()
+Returns an initial point.
+
+#### Method: getPointByTraveledData(traveledPathData)
+This function calculates where the new point will be. Returns the new point.
+
+
+
+
