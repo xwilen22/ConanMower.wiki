@@ -1,4 +1,4 @@
-# Our process
+# Our process :godmode:
 **Pre-planning**: A Git repository was created, decisions on what language was going to be used, also about code standards, how documentation was going to be written and the architecture of the system. 
 We then went through the high level requirements and made low level requirements, time estimating them and made a definition of done. 
 
