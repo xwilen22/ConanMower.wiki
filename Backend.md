@@ -92,11 +92,11 @@ Handles everything related to the serial port used in connection to the Arduino.
 #### Method: ```constructor(serialPortString)```
 returns an initialized object to a specific port specified as parameter.
 
-#### Method: ```getObjectOnRecieve()```
-returns the 5 incoming bytes from the serial port specified in the connection.
+#### Method: ```readByteToInt(nrOfBytes, endian)
+Reads the first value in the buffer and parse it to an integer. It returns an integer.
 
-#### Method: ```getDataClass(retrievedByteList)```
-This method takes the bytearray sent from the arduino, parses it, and returns the correct attributes as a dictionary.
+#### Method: ```getBytesOnRecieve()```
+This method reads the data coming in from the arduino and returns it as a list.
 
 
 ## Protocol: Mower › Backend
