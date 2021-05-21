@@ -1,8 +1,9 @@
 # Table of Contents
 * [UI/UX (Frontend)](https://github.com/xwilen22/ConanMower/wiki/App#uiux-frontend)
+* [ViewModels (Frontend-(App)Backend Comm)](https://github.com/xwilen22/ConanMowr/wiki/App#viewmodels-frontend-app-backend-comm)
 * [Bluetooth (Comm w/ Arduino)](https://github.com/xwilen22/ConanMower/wiki/App#bluetooth-comm-w-arduino)
 * [Database/Firestore](https://github.com/xwilen22/ConanMower/wiki/App#databasefirestore)
-
+c
 # UI/UX (Frontend)
 ![UI/UX Mockup](https://i.ibb.co/S5MJBr1/Conan-Mockup.png)
 ## AutoFragment.kt
