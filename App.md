@@ -9,7 +9,7 @@
 ## AutoFragment.kt
 Fragment for automatic driving of the mower
 
-**ViewModel: DataBaseViewModel**
+**ViewModel: [DataBaseViewModel](https://github.com/xwilen22/ConanMower/wiki/App#databaseviewmodelkt)**
 
 ### Method: ```setUpNavigationButtons()```
 Sets up the navigation by referencing the navigation graph
@@ -23,7 +23,7 @@ Plays specific animation.
 ## ManualFragment.kt
 Fragment for driving the mower manually
 
-**ViewModel: BluetoothViewModel**
+**ViewModel: [BluetoothViewModel](https://github.com/xwilen22/ConanMower/wiki/App#bluetoothviewmodelkt)**
 
 ### Method: ```setUpNavigationButtons()```
 Sets up the navigation by referencing the navigation graph
@@ -49,7 +49,7 @@ Checks if Bluetooth LE is supporeted, if user gets notifed and then gets popped 
 ## PathFragment.kt
 Fragment for choosing which session to show the traveled path for.
 
-**ViewModel: [DataBaseViewModel](https://github.com/xwilen22/ConanMower/wiki/App#bluetoothviewmodelkt)**
+**ViewModel: [DataBaseViewModel](https://github.com/xwilen22/ConanMower/wiki/App#databaseviewmodelkt)**
 
 ### Method: ```setUpNavigationButtons()```
 Sets up the navigation by referencing the navigation graph
