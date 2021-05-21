@@ -93,7 +93,7 @@ This class sets up and handles a serial connection between the Raspberry PI and 
 #### Method: ```constructor(serialPortString)```
 Creates the connection through a specified serial port.
 
-#### Method: ```readByteToInt(nrOfBytes, endian)
+#### Method: ```readByteToInt(nrOfBytes, endian)```
 Reads the first value in the buffer and parse it to an integer. It returns an integer.
 
 #### Method: ```getBytesOnRecieve()```
