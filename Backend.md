@@ -24,7 +24,7 @@ Represents the traveled path.
 ## data/traveledPath.py
 
 ### Class: TraveledPathData
-```diff
+```
 This class handles the following low-level requirements:``` ***Send data to firebase***
 
 
