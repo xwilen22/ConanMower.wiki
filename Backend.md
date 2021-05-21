@@ -60,10 +60,10 @@ Handles everything related to the database
 
 This class handles the connection and each call to and from the database.
 
-#### Method: ```constructor(dataSettings)```
+#### Method: ```constructor(collectionName)```
 The constructor establishes a connection to the database and assigns an attribute for each document used from the database. Right now, it's just the TraveledPath document.
 
-#### Method: ```insertItem(documentDictionary)```
+#### Method: ```insertItem(dataDict)```
 This function is used to insert an item into the database.
 
 #### Method: ````getSession(buffer)````
