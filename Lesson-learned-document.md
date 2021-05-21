@@ -42,14 +42,15 @@ All technical aspects should have been outlined from the start with supporting r
 * MeBlock build set
 ## Extras
 * MeBlock documentation was poorly made for internal components and ports, extensive research was conducted to find promising results. 
-* Lesson learned from technical aspects
-* MeBlock libraries were used at the beginning for simplicity, but quickly stacked problems and were later used as inspiration for classes. We should have used the libraries just as inspiration from the beginning to create classes and object oriented code. The MeBlock documentation did make it more difficult to create code from scratch. 
-* The MeBlock set made it easy to build the robot and getting started, it came at the cost of flexibility. It would have been a more entertaining and better learning experience to build a robot from scratch. 
+## Lesson learned from technical aspects
+MeBlock libraries were used at the beginning for simplicity, but quickly stacked problems and were later used as inspiration for classes. We should have used the libraries just as inspiration from the beginning to create classes and object oriented code. The MeBlock documentation did make it more difficult to create code from scratch. 
+The MeBlock set made it easy to build the robot and getting started, it came at the cost of flexibility. It would have been a more entertaining and better learning experience to build a robot from scratch. 
 
 # Collaboration
 
 * Our own discord server: All communication happen here with different channels of the four categories (Mower, backend, app, documentation) 
 * Pair programming: Remote or in person pair programming.
+
 ## Lesson learned from collaboration
 Discord server was a great tool to keep a good communication with the whole team and the team in each category of mower, backend and app. Also you could jump into one of the voice channels with others to quickly solve problems. This pair programming happened both remote and in person. By having meetings and using discord for communications, dividing the work has been easy and enabled the team to work on different parts and finish quickly. 
 
