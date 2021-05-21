@@ -32,11 +32,17 @@ This class handles the following low-level requirements:
 This class contains all of the attributes used to store data in the TraveledPath document in the database. The data attributes are:
 - currentAngle: Int
 - traveledDistance: Int
-- endedByBorder: Bool
+- stoppedByObstacle: Bool
 - endTime: Datetime
 
-#### Method: ```Constructor (currentAngle, traveledDistance, endedByBorder)```
+#### Method: ```constructor (data, turnedLeft, angleChange, traveledDistance, stoppedByObstacle)```
 The constructor assigns each attribute with the input parameters sent from the mower. The current date time is also generated here.
+
+#### Method: ```overrideTimeStamp(dateTimeStamp)```
+Override with the newly fetched datetime.
+
+#### Method: ```overrideAngle(newAngle)```
+Override with the newly fetched angle.
 
 #### Method: ```getDictionary()```
 This function returns a dictionary consisting of each attribute used in the traveled path document in the database.
