@@ -22,12 +22,12 @@ Represents the traveled path.
 **EndedByBorder** Did the mower change direction because of the border (true) or because of a obstacle (false).
 
 ## data/traveledPath.py
-
-### Class: TraveledPathData
 ```diff
 This class handles the following low-level requirements: 
 + Send data to firebase
 ```
+
+### Class: TraveledPathData
 
 This class contains all of the attributes used to store data in the TraveledPath document in the database. The data attributes are:
 - currentAngle: Int
@@ -43,14 +43,14 @@ This function returns a dictionary consisting of each attribute used in the trav
 
 
 ## firebaseClient.py
-Handles everything related to the database
-
-
-### Class: FirebaseClient
 ```diff
 This class handles the following low-level requirements: 
 + Send data to firebase
 ```
+Handles everything related to the database
+
+### Class: FirebaseClient
+
 This class handles the connection and each call to and from the database.
 
 #### Method: ```Constructor(dataSettings)```
@@ -73,14 +73,15 @@ Retrieves the newest session event children from database
 How the Mower communicates with the Backend
 
 ## mowerSerialiser.py
-Handles everything related to the serial port used in connection to the Arduino.
-
-### Class: SerialConnection
 ```diff
 This class handles the following low-level requirements: 
 + Mower --> Raspberry Pi - Convert data to correct format
 + Recieve data from mower
 ```
+Handles everything related to the serial port used in connection to the Arduino.
+
+### Class: SerialConnection
+
 #### Method: ```Constructor(serialPortString)```
 returns an initialized object to a specific port specified as parameter.
 
