@@ -1,9 +1,9 @@
 # Table of Contents
 * [UI/UX (Frontend)](https://github.com/xwilen22/ConanMower/wiki/App#uiux-frontend)
-* [ViewModels (Frontend-(App)Backend Comm)](https://github.com/xwilen22/ConanMowr/wiki/App#viewmodels-frontend-app-backend-comm)
+* [ViewModels (Frontend-(App)Backend Comm)](https://github.com/xwilen22/ConanMower/wiki/App#viewmodels)
 * [Bluetooth (Comm w/ Arduino)](https://github.com/xwilen22/ConanMower/wiki/App#bluetooth-comm-w-arduino)
 * [Database/Firestore](https://github.com/xwilen22/ConanMower/wiki/App#databasefirestore)
-c
+
 # UI/UX (Frontend)
 ![UI/UX Mockup](https://i.ibb.co/S5MJBr1/Conan-Mockup.png)
 ## AutoFragment.kt
@@ -59,7 +59,8 @@ Sets up the spinner and populate it with the sessions from the database
 
 ***
 
-# ViewModels (Frontend-(App)Backend Comm)
+# ViewModels
+ViewModels are used to connect application backend with frontend
 
 ## BluetoothViewModel.kt
 ViewModel for listening to bluetooth changes and communicate these changes to the frontend.
