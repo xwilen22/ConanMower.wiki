@@ -13,8 +13,9 @@ Welcome to the Conan Mower wiki!
 
 ## Work Breakdown Structure
 
-![Work Breakdown Structure](https://i.ibb.co/vmKLnMG/WBS-Conan-Mower.png)
 TODO https://drive.google.com/file/d/1CBC9JVUh5EJR9nPt_ylJAPNAMaGpC4ds/view?usp=sharing
+
+![Work Breakdown Structure](https://i.ibb.co/vmKLnMG/WBS-Conan-Mower.png)
 
 ## Read More
 On the menu to the left you can find the different components of Conan Mower.
