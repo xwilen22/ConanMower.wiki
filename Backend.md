@@ -94,7 +94,10 @@ This method takes the bytearray sent from the arduino, parses it, and returns th
 
 
 ## Protocol: Mower › Backend
-
+```diff
+This class handles the following low-level requirements: 
++ Mower --> RPI protocol
+```
 How data is defined and sent on communication between the Mower and the Backend
 
 ### Data
