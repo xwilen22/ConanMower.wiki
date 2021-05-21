@@ -171,6 +171,28 @@ Returns an initial point.
 #### Method: ```getPointByTraveledData(traveledPathData)```
 This function calculates where the new point will be. Returns the new point.
 
+## mowerMap.js
+Javascript file that places points on the map in the user interface.
 
+#### Method: ```placeAllPoints(pointList)```
+Places the points on the map.
+
+#### Method: ```getPointGraphic(xPosition, yPosition, isObstaclePoint)```
+Get a point graphic from the SVG namespace.
+
+#### Method: ```getMowerGraphic(xPosition, yPosition)```
+Constructs a triangle to represent the mower.
+
+#### Method: ```getStartGraphic(xPosition, yPosition)```
+Get the start coordinate which is the dot in green.
+
+## refreshUserPage.js
+Javascript file used to refresh the page after a set time and display a loading indicator along with a countdown timer.
+
+#### Method: ```refreshPageEvent(event)```
+Function that refreshes the page every 6 seconds.
+
+#### Method: ```removePointFromLoadingBar(loadingBarLists)```
+Removes one bar from the graphical loading indicator.
 
 
