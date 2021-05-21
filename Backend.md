@@ -88,9 +88,10 @@ This class handles the following low-level requirements:
 Handles everything related to the serial port used in connection to the Arduino.
 
 ### Class: SerialConnection
+This class sets up and handles a serial connection between the Raspberry PI and mower (Arduino).
 
 #### Method: ```constructor(serialPortString)```
-returns an initialized object to a specific port specified as parameter.
+Creates the connection through a specified serial port.
 
 #### Method: ```readByteToInt(nrOfBytes, endian)
 Reads the first value in the buffer and parse it to an integer. It returns an integer.
