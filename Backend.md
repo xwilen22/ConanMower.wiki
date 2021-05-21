@@ -164,13 +164,13 @@ This file is used to handle sessions.
 ### Class: PathSession
 This class handles one session with coordinates used in the map.
 
-#### Constructor()
+#### Method: ```Constructor()```
 Initialize required datatypes used to calculate the path.
 
-#### Method: getFirstPoint()
+#### Method: ```getFirstPoint()```
 Returns an initial point.
 
-#### Method: getPointByTraveledData(traveledPathData)
+#### Method: ```getPointByTraveledData(traveledPathData)```
 This function calculates where the new point will be. Returns the new point.
 
 
