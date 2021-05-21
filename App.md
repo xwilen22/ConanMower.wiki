@@ -1,6 +1,6 @@
 # Table of Contents
 * [UI/UX (Frontend)](https://github.com/xwilen22/ConanMower/wiki/App#uiux-frontend)
-* [ViewModels (Frontend-(App)Backend Comm)](https://github.com/xwilen22/ConanMower/wiki/App#viewmodels)
+* [ViewModels](https://github.com/xwilen22/ConanMower/wiki/App#viewmodels)
 * [Bluetooth (Comm w/ Arduino)](https://github.com/xwilen22/ConanMower/wiki/App#bluetooth-comm-w-arduino)
 * [Database/Firestore](https://github.com/xwilen22/ConanMower/wiki/App#databasefirestore)
 
@@ -49,7 +49,7 @@ Checks if Bluetooth LE is supporeted, if user gets notifed and then gets popped 
 ## PathFragment.kt
 Fragment for choosing which session to show the traveled path for.
 
-**ViewModel: DataBaseViewModel**
+**ViewModel: [DataBaseViewModel](https://github.com/xwilen22/ConanMower/wiki/App#viewmodels#BluetoothViewModel)**
 
 ### Method: ```setUpNavigationButtons()```
 Sets up the navigation by referencing the navigation graph
