@@ -24,8 +24,10 @@ Represents the traveled path.
 ## data/traveledPath.py
 
 ### Class: TraveledPathData
+```diff
+This class handles the following low-level requirements: 
++ Send data to firebase
 ```
-This class handles the following low-level requirements:``` ***Send data to firebase***
 
 
 This class contains all of the attributes used to store data in the TraveledPath document in the database. The data attributes are:
