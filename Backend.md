@@ -60,7 +60,7 @@ Handles everything related to the database
 
 This class handles the connection and each call to and from the database.
 
-#### Method: ```Constructor(dataSettings)```
+#### Method: ```constructor(dataSettings)```
 The constructor establishes a connection to the database and assigns an attribute for each document used from the database. Right now, it's just the TraveledPath document.
 
 #### Method: ```insertItem(documentDictionary)```
@@ -89,7 +89,7 @@ Handles everything related to the serial port used in connection to the Arduino.
 
 ### Class: SerialConnection
 
-#### Method: ```Constructor(serialPortString)```
+#### Method: ```constructor(serialPortString)```
 returns an initialized object to a specific port specified as parameter.
 
 #### Method: ```getObjectOnRecieve()```
