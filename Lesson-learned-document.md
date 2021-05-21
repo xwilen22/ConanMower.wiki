@@ -43,7 +43,7 @@ All technical aspects should have been outlined from the start with supporting r
 ## Extras
 * MeBlock documentation was poorly made for internal components and ports, extensive research was conducted to find promising results. 
 ## Lesson learned from technical aspects
-MeBlock libraries were used at the beginning for simplicity, but quickly stacked problems and were later used as inspiration for classes. We should have used the libraries just as inspiration from the beginning to create classes and object oriented code. The MeBlock documentation did make it more difficult to create code from scratch. 
+MeBlock libraries were used at the beginning for simplicity, but quickly stacked problems. The MeBlock libraries were later used as inspiration for classes. We should have used the libraries just as inspiration from the beginning to create classes and object oriented code. The MeBlock documentation did make it more difficult to create code from scratch. 
 The MeBlock set made it easy to build the robot and getting started, it came at the cost of flexibility. It would have been a more entertaining and better learning experience to build a robot from scratch. 
 
 # Collaboration
