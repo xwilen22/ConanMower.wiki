@@ -29,7 +29,6 @@ This class handles the following low-level requirements:
 + Send data to firebase
 ```
 
-
 This class contains all of the attributes used to store data in the TraveledPath document in the database. The data attributes are:
 - currentAngle: Int
 - traveledDistance: Int
@@ -48,6 +47,10 @@ Handles everything related to the database
 
 
 ### Class: FirebaseClient
+```diff
+This class handles the following low-level requirements: 
++ Send data to firebase
+```
 This class handles the connection and each call to and from the database.
 
 #### Method: ```Constructor(dataSettings)```
@@ -73,7 +76,11 @@ How the Mower communicates with the Backend
 Handles everything related to the serial port used in connection to the Arduino.
 
 ### Class: SerialConnection
-
+```diff
+This class handles the following low-level requirements: 
++ Mower --> Raspberry Pi - Convert data to correct format
++ Recieve data from mower
+```
 #### Method: ```Constructor(serialPortString)```
 returns an initialized object to a specific port specified as parameter.
 
@@ -115,5 +122,3 @@ How data is defined and sent on communication between the Mower and the Backend
 ***
 # Interface
 Graphical user interface. A web based interface containing a map visualizing the path of the Mower during autonomous mode. It uses Bottle as its engine.
-
-
