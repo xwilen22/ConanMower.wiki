@@ -151,8 +151,6 @@ Runs when a user enters the home page. Renders the points and map to be correctl
 #### Method: ```send_static(filename)```
 When a call is made to a file in the public folder, that file is fetched.
 
-***
-
 ## pathSession.py
 ```diff
 This class handles the following low-level requirements: 
