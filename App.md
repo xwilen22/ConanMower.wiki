@@ -8,12 +8,16 @@
 ## AutoFragment.kt
 Fragment for automatic driving of the mower
 
-**ViewModel: None**
+**ViewModel: DataBaseViewModel**
 
 ### Method: ```setUpNavigationButtons()```
 Sets up the navigation by referencing the navigation graph
 
+### Method: ```playAnimationSequence()```
+Plays sequence of animation depending on detected object. Calls playMowerAnimation() to play specific animation.
 
+### Method: ```playMowerAnimation()```
+Plays specific animation.
 
 ## ManualFragment.kt
 Fragment for driving the mower manually
@@ -44,7 +48,7 @@ Checks if Bluetooth LE is supporeted, if user gets notifed and then gets popped 
 ## PathFragment.kt
 Fragment for choosing which session to show the traveled path for.
 
-**ViewModel: PathViewModel**
+**ViewModel: DataBaseViewModel**
 
 ### Method: ```setUpNavigationButtons()```
 Sets up the navigation by referencing the navigation graph
