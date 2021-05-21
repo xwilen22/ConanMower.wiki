@@ -49,7 +49,7 @@ Checks if Bluetooth LE is supporeted, if user gets notifed and then gets popped 
 ## PathFragment.kt
 Fragment for choosing which session to show the traveled path for.
 
-**ViewModel: [DataBaseViewModel](https://github.com/xwilen22/ConanMower/wiki/App#viewmodels##bluetoothviewmodel-kt)**
+**ViewModel: [DataBaseViewModel](https://github.com/xwilen22/ConanMower/wiki/App#viewmodels##bluetoothviewmodel)**
 
 ### Method: ```setUpNavigationButtons()```
 Sets up the navigation by referencing the navigation graph
@@ -62,7 +62,7 @@ Sets up the spinner and populate it with the sessions from the database
 # ViewModels
 ViewModels are used to connect application backend with frontend
 
-## BluetoothViewModel.kt
+## BluetoothViewModel
 ViewModel for listening to bluetooth changes and communicate these changes to the frontend.
 
 ### Method: ```tryToConnectBluetoothToArduino()```
