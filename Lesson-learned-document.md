@@ -27,9 +27,10 @@ The Backlog is used to hold low-level requirements which are used as reference t
 Each task is labeled by which component it belongs to. When a task is put in the In progress column, one or more developers is assigned to that task. When a task is finished it is put in the Done column. Along with being labeled as done, it is also “closed” and therefore marking it as done for future sprints. When a low-level requirement is fulfilled it is also closed.
 
 **GitHub Wiki**: Used for documentation, each page explains the part and in that part each component in the project is documented.
-Lesson learned from our process
+
+## Lesson learned from our process
 The group learned that the pre-planning phase is important to have a solid foundation on what the scope of the project is and also made it easy for all members with a decided code standard and written documentation. Sprint meetings and retrospectives each Thursday and Friday gave everyone a good idea of what needs to be done and how each task is going. However, when only working two days a week, a lot of time went into the meetings.
-All technical aspects should have been outlined from the start with supporting research. Thereby, minimising the amount technology switches in libraries, cables etc.
+All technical aspects should have been outlined from the start with supporting research. Thereby, minimizing the amount technology switches in libraries, cables etc.
 
 # Technical aspects
 ## Bugs
