@@ -15,7 +15,7 @@
 <img width="50%" alt="" src="https://i.ibb.co/TK7DnhH/mower-state-machine.png">
 
 
-<img width="50%" alt="" src="https://i.ibb.co/9vg34nS/Blank-diagram-Algorithm-flowchart-example.png">
+<img width="50%" alt="" src="https://i.ibb.co/rFSz57b/Blank-diagram-Algorithm-flowchart-example-1.png">
 
 ***
 # Mower
