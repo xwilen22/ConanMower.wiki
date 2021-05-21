@@ -1,17 +1,17 @@
 
 NOTE: This is a VIP
 
-#Conan Mower Wiki - The Software Design Description
+# Conan Mower Wiki - The Software Design Description
 Welcome to the Conan Mower wiki!
 
 ## Architectural Design
 ![Architectural design](https://i.ibb.co/HdwjX23/App-Connection-1.png)
 
-##Code Conventions
+## Code Conventions
 
 [Conventions](https://github.com/xwilen22/ConanMower/wiki/_Conventions)
 
-##Work Breakdown Structure
+## Work Breakdown Structure
 
 ![Work Breakdown Structure](https://i.ibb.co/vmKLnMG/WBS-Conan-Mower.png)
 TODO https://drive.google.com/file/d/1CBC9JVUh5EJR9nPt_ylJAPNAMaGpC4ds/view?usp=sharing
@@ -35,4 +35,4 @@ The three main components are:
 
 Besides these main components, the following exists:
 * [Test Report - tests tests tests](https://github.com/xwilen22/ConanMower/wiki/Test-report)
- [Lessons Learned - the lesson we as a project group have learned during the project](https://github.com/xwilen22/ConanMower/wiki/Lesson-learned-document)
+* [Lessons Learned - the lesson we as a project group have learned during the project](https://github.com/xwilen22/ConanMower/wiki/Lesson-learned-document)
