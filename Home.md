@@ -19,7 +19,8 @@ TODO https://drive.google.com/file/d/1CBC9JVUh5EJR9nPt_ylJAPNAMaGpC4ds/view?usp=
 
 ## Read More
 On the menu to the left you can find the different components of Conan Mower.
-The three main components are:
+
+The main components are:
 * [Mower](https://github.com/xwilen22/ConanMower/wiki/Mower)
 > Even more information about how the Mower can be found in:
 > * [Mower Case - the casing of the mower](https://github.com/xwilen22/ConanMower/wiki/Mower-Case)
