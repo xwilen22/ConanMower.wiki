@@ -26,10 +26,11 @@ The three main components are:
 > * [Bluetooth Protocol- bluetooth protocol between app and mower](https://github.com/xwilen22/ConanMower/wiki/Bluetooth-Protocol)
 
 * [App](https://github.com/xwilen22/ConanMower/wiki/App)
+> Even more information about how the app can be found in:
 > * [Bluetooth Protocol- bluetooth protocol between app and mower](https://github.com/xwilen22/ConanMower/wiki/Bluetooth-Protocol)
 
 * [Backend](https://github.com/xwilen22/ConanMower/wiki/Backend)
-Even more information about how the Backend can be found in:
+> Even more information about how the Backend can be found in:
 > * [Wiring - the wiring of the rasberry pi](https://github.com/xwilen22/ConanMower/wiki/Wiring)
 
 Besides these main components, the following exists:
