@@ -31,6 +31,7 @@ Each task is labeled by which component it belongs to. When a task is put in the
 ## Lesson learned from our process
 The group learned that the pre-planning phase is important to have a solid foundation on what the scope of the project is and also made it easy for all members with a decided code standard and written documentation. Sprint meetings and retrospectives each Thursday and Friday gave everyone a good idea of what needs to be done and how each task is going. However, when only working two days a week, a lot of time went into the meetings.
 All technical aspects should have been outlined from the start with supporting research. Thereby, minimizing the amount technology switches in libraries, cables etc.
+
 We calculated how many hours we were going to spend on the project and distributed every hour on our low level requirements, we should have estimated how long time we think it takes without worrying about spending every hour instead.
 
 # Technical aspects
