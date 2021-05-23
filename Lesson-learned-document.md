@@ -6,9 +6,9 @@ We then went through the high level requirements and made low level requirements
 
 *Fig 1: First iteration of low-level requirements*
 
-<img width="49%" alt="" src="https://media.discordapp.net/attachments/826739315286474762/829702511559835658/20210408_145321.jpg">
-
 <img width="49%" alt="" src="https://cdn.discordapp.com/attachments/829706271627935774/829726234170228806/20210408_163502.jpg">
+
+<img width="49%" alt="" src="https://media.discordapp.net/attachments/826739315286474762/829702511559835658/20210408_145321.jpg">
 
 *Fig 2 (left): Second iteration of low-level requirements, these became the use cases seen in the project boards. Fig 2 (right): The first architectural overview*
 
