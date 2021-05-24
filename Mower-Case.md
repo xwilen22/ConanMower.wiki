@@ -3,7 +3,6 @@
 ## Enclosure
 <img width="50%" alt="" src="https://i.ibb.co/HH4f46c/Conan-Mower-case.png">
 
-
 The enclosure is 3D-printed in PLA. It snaps on to the chassi.
 
 ***
