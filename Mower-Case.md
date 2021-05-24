@@ -5,7 +5,6 @@
 
 The enclosure is 3D-printed in PLA. It snaps on to the chassi.
 
-### STL-file
 ***
 
 ## Wheel distance
@@ -13,7 +12,6 @@ The enclosure is 3D-printed in PLA. It snaps on to the chassi.
 
 Originally the wheel chafe on the chassi and creates friction. This distance makes the wheel sit two millimeters further out on the axis and makes the wheel turn freely without friction.
 
-### STL-file
 ***
 
 ## Raspberry Pi Zero holder
@@ -21,8 +19,3 @@ Originally the wheel chafe on the chassi and creates friction. This distance mak
 
 The Raspberry Pi Zero is mounted upside down with two m3 hex standoffs and m3 nut. 
 The upside down mounting is needed because the IO pins require space which is utilized under the Pi. 
-
-### STL-file
-
-![]()
-![]()
