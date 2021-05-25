@@ -23,7 +23,7 @@ Represents the traveled path.
 
 ## data/traveledPath.py
 ```diff
-This class handles the following low-level requirements: 
+This module handles the following low-level requirements: 
 + Send data to firebase
 ```
 
@@ -50,8 +50,8 @@ This function returns a dictionary consisting of each attribute used in the trav
 
 ## firebaseClient.py
 ```diff
-This class handles the following low-level requirements: 
-+ Send data to firebase
+This module handles the following low-level requirements: 
++ Send data to Firebase
 + Path History
 ```
 Handles everything related to the database
@@ -81,9 +81,9 @@ How the Mower communicates with the Backend
 
 ## mowerSerialiser.py
 ```diff
-This class handles the following low-level requirements: 
+This module handles the following low-level requirements: 
 + Mower --> Raspberry Pi - Convert data to correct format
-+ Recieve data from mower
++ Receive data from mower
 ```
 Handles everything related to the serial port used in connection to the Arduino.
 
@@ -102,7 +102,7 @@ This method reads the data coming in from the arduino and returns it as a list.
 
 ## Protocol: Mower › Backend
 ```diff
-This class handles the following low-level requirements: 
+This section handles the following low-level requirements: 
 + Mower --> RPI protocol
 ```
 How data is defined and sent on communication between the Mower and the Backend
@@ -137,7 +137,7 @@ Graphical user interface. A web based interface containing a map visualizing the
 
 ## mapInterface.py
 ```diff
-This class handles the following low-level requirements: 
+This module handles the following low-level requirements: 
 + Visualize Mower path
 + Path History
 ```
@@ -183,7 +183,7 @@ This function calculates where the new point will be. Returns the new point.
 
 ## mowerMap.js
 ```diff
-This class handles the following low-level requirements: 
+This script handles the following low-level requirements: 
 + Visualize Mower path
 ```
 Javascript file that places points on the map in the user interface.
@@ -202,7 +202,7 @@ Get the start coordinate which is the dot in green.
 
 ## refreshUserPage.js
 ```diff
-This class handles the following low-level requirements: 
+This script handles the following low-level requirements: 
 + Visualize Mower path
 ```
 Javascript file used to refresh the page after a set time and display a loading indicator along with a countdown timer.
