@@ -146,8 +146,12 @@ Responsible for prompting the user to turn on bluetooth on the device.
 ***
 # Database/Firestore 
 ## TraveledPath.kt
-### TraveledPath - Data class that contains all of the attributes used to get data from TraveledPath document in the database, The data attributes are:
-* endTime: String - Timestamp when the path was ended.
-* currentAngle: Int  - The current relative angle of the mower.
-* StoppedByObstacle: Int - Did the mower change direction because of the border (true) or because of a obstacle (false).
-* traveledDistance: Int - How many centimeters the Mower have traveled from the start of its path until the end.
+### TraveledPath - Data class that contains all of the attributes of driving in a direction. The data attributes are:
+* endTime: String - Timestamp when the direction was ended
+* currentAngle: Int  - The current relative angle of the mower
+* StoppedByObstacle: Int - Did the mower change direction because of the border (true) or an obstacle (false)
+* traveledDistance: Int - How many centimeters the Mower have traveled from the start of its direction until the end
+
+### TraveledPathSession - Data class that contains a list of all driven directions which forms a "session". The data attributes are:
+* sessionName: String - Unique session name (from database)
+* traveledPaths: MutableList<TraveledPath> - A list of all driven directions (in this session) and related attributes
