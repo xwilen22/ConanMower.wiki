@@ -58,9 +58,6 @@ Discord server was a great tool to keep a good communication with the whole team
 
 
 # Results
-All of the high level requirements set by Husqvarna AB were fulfilled. 
-
-<img width="49%" alt="" src="https://cdn.discordapp.com/attachments/829706271627935774/829726234170228806/20210408_163502.jpg">
-
-TODO: Link video of demo to show that everything was fulfilled
+All of the high level requirements set by Husqvarna AB were fulfilled and tested.
+See [Test report](https://github.com/xwilen22/ConanMower/wiki/Test-report) for verification.
 
