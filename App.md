@@ -157,3 +157,8 @@ Data class that contains all of the attributes of driving in a direction. The da
 Data class that contains a list of all driven directions which forms a "session". The data attributes are:
 * sessionName: String - Unique session name (from database)
 * traveledPaths: MutableList<TraveledPath> - A list of all driven directions (in this session) and related attributes
+
+### Coordinates
+Data class that contains the X and Y coordinates of when a new driving direction is initiated. The data attributes are:
+* xCoordinate: Float
+* yCoordinate: Float
