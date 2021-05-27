@@ -3,7 +3,7 @@
 ## Table of Contents
 * [Figures](https://github.com/xwilen22/ConanMower/wiki/Mower#Figures)
 * [MotorEncoder.h](https://github.com/xwilen22/ConanMower/wiki/Mower#motorEncoderh)
-* [Heartbeat.h](https://github.com/xwilen22/ConanMower/wiki/Mower#Hearbeath)
+* [Heartbeat.h](https://github.com/xwilen22/ConanMower/wiki/Mower#Heartbeath)
 * [LedRing.h](https://github.com/xwilen22/ConanMower/wiki/Mower#LedRingh)
 * [Motor.h](https://github.com/xwilen22/ConanMower/wiki/Mower#Motorh)
 * [CommunicationControl.h](https://github.com/xwilen22/ConanMower/wiki/Mower#CommunicationControlh)
