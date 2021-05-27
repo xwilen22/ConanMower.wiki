@@ -163,6 +163,10 @@ This part handles the following low-level requirements:
 ```
 ### Method: ```initListenForObstacles()```
 ---
+### Method: ```startListenForObstacles()```
+---
+### Method: ```stopListenForObstacles()```
+---
 ### Method: ```readDataFromRealtimeDatabase()```
 ---
 
