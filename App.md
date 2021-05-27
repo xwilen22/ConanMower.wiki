@@ -165,6 +165,7 @@ This part handles the following low-level requirements:
 ### Method: ```startListenForObstacles()```
 ### Method: ```stopListenForObstacles()```
 ### Method: ```readDataFromRealtimeDatabase()```
+Responsible for fetching the latest driving sessions(max 5) from the database and then listen for relevant changes in the database.
 ---
 
 ## TraveledPath.kt
