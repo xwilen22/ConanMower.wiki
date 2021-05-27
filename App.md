@@ -25,7 +25,6 @@ Plays specific animation.
 This module handles the following low-level requirements: 
 + Send driving instruction to Mower
 ```
-Fragment for driving the mower manually
 
 **ViewModel: [BluetoothViewModel](https://github.com/xwilen22/ConanMower/wiki/App#bluetoothviewmodelkt)**
 
