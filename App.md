@@ -151,3 +151,17 @@ Data class that contains all of the attributes used to get data from TraveledPat
 * currentAngle: Int
 * StoppedByObstacle: Int
 * traveledDistance: Int
+
+
+## TraveledPath.kt
+Represents the traveled path.
+
+![ER-Diagram for Mower database](https://i.ibb.co/jTqbGSP/Traveled-Path-Diagram.png)
+
+**EndTime** Timestamp when the path was ended.
+
+**CurrentAngle** The current relative angle of the mower.
+
+**TraveledDistance** How many centimeters the Mower have traveled from the start of its path until the end.
+
+**EndedByBorder** Did the mower change direction because of the border (true) or because of a obstacle (false).
