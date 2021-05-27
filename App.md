@@ -162,11 +162,8 @@ This part handles the following low-level requirements:
 + Retrieve data from Firebase
 ```
 ### Method: ```initListenForObstacles()```
----
 ### Method: ```startListenForObstacles()```
----
 ### Method: ```stopListenForObstacles()```
----
 ### Method: ```readDataFromRealtimeDatabase()```
 ---
 
