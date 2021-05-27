@@ -152,6 +152,7 @@ Responsible for prompting the user to turn on bluetooth on the device.
 * StoppedByObstacle: Int - Did the mower change direction because of the border (true) or an obstacle (false)
 * traveledDistance: Int - How many centimeters the Mower have traveled from the start of its direction until the end
 
-### TraveledPathSession - Data class that contains a list of all driven directions which forms a "session". The data attributes are:
+### TraveledPathSession
+Data class that contains a list of all driven directions which forms a "session". The data attributes are:
 * sessionName: String - Unique session name (from database)
 * traveledPaths: MutableList<TraveledPath> - A list of all driven directions (in this session) and related attributes
