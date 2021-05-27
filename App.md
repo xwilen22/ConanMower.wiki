@@ -51,7 +51,7 @@ It references XML id anim_bt and bt_indicator.
 Tries to connect to Bluetooth if not currently connected.
 
 ### Method: ```checkIfBluetoothLESupported()```
-Checks if Bluetooth LE is supporeted, if user gets notifed and then gets popped back to previous fragment.
+Checks if Bluetooth LE is supporeted. If not, user gets notifed and then gets popped back to previous fragment.
 
 ## PathFragment.kt
 Fragment for choosing which session to show the traveled path for.
