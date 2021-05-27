@@ -5,6 +5,10 @@
 * [Database/Firestore](https://github.com/xwilen22/ConanMower/wiki/App#databasefirestore)
 
 # UI/UX (Frontend)
+```diff
+This part handles the following low-level requirements: 
++ UI/UX Design
+```
 ![UI/UX Mockup](https://i.ibb.co/S5MJBr1/Conan-Mockup.png)
 ## AutoFragment.kt
 Fragment for automatic driving of the mower
