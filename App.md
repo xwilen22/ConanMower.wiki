@@ -155,7 +155,17 @@ Responsible for prompting the user to turn on bluetooth on the device.
 ### 
 
 ***
-# Database/Firestore 
+# Database/Firestore
+## DatabaseViewModel.kt
+```diff
+This part handles the following low-level requirements: 
++ Retrieve data from Firebase
+```
+### Method: ```initListenForObstacles()```
+---
+### Method: ```readDataFromRealtimeDatabase()```
+---
+
 ## TraveledPath.kt
 ### TraveledPath
 Data class that contains all of the attributes of driving in a direction. The data attributes are:
