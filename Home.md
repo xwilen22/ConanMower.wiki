@@ -2,7 +2,7 @@
 Welcome to the Conan Mower wiki!
 
 ## Architectural Design
-![Architectural design](https://i.ibb.co/HdwjX23/App-Connection-1.png)
+![Architectural design](https://cdn.discordapp.com/attachments/829706694426361887/847467013638062080/AppConnection.png)
 
 ## Code Conventions
 
