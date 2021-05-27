@@ -148,10 +148,10 @@ Responsible for prompting the user to turn on bluetooth on the device.
 ## TraveledPath.kt
 ### TraveledPath - Data class that contains all of the attributes used to get data from TraveledPath document in the database, The data attributes are:
 * endTime: String 
-- Timestamp when the path was ended.
+Timestamp when the path was ended.
 * currentAngle: Int 
-- The current relative angle of the mower.
+The current relative angle of the mower.
 * StoppedByObstacle: Int 
-- Did the mower change direction because of the border (true) or because of a obstacle (false).
+Did the mower change direction because of the border (true) or because of a obstacle (false).
 * traveledDistance: Int 
-- How many centimeters the Mower have traveled from the start of its path until the end.
+How many centimeters the Mower have traveled from the start of its path until the end.
