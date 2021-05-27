@@ -162,10 +162,14 @@ This part handles the following low-level requirements:
 + Retrieve data from Firebase
 ```
 ### Method: ```initListenForObstacles()```
+TODO
 ### Method: ```startListenForObstacles()```
+TODO
 ### Method: ```stopListenForObstacles()```
+TODO
 ### Method: ```readDataFromRealtimeDatabase()```
 Responsible for fetching the latest driving sessions(max 5) from the database and then listen for relevant changes in the database.
+
 ---
 
 ## TraveledPath.kt
