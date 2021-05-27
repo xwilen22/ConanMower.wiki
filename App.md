@@ -109,6 +109,10 @@ when it cannot read from database because of some type of error.
 # Bluetooth (Comm w/ Arduino)
 
 ## BluetoothConnectionHandler.kt
+```diff
+This module handles the following low-level requirements: 
++ Bluetooth
+```
 
 ### Method: ```startDiscovery()```
 Discovers other bluetooth devices and cancels the discovery after 20 seconds if bluetooth connection has not been established.
