@@ -1,6 +1,3 @@
-
-NOTE: This is a VIP
-
 # Conan Mower Wiki - The Software Design Description
 Welcome to the Conan Mower wiki!
 
