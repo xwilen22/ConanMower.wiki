@@ -172,7 +172,7 @@ This file is used to handle sessions.
 ### Class: PathSession
 This class handles one session with coordinates used in the map.
 
-#### Method: ```Constructor()```
+#### Method: ```constructor()```
 Initialize required datatypes used to calculate the path.
 
 #### Method: ```getFirstPoint()```
