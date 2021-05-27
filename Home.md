@@ -35,5 +35,5 @@ The main components are:
 > * [Wiring](https://github.com/xwilen22/ConanMower/wiki/Wiring)  - the wiring of the raspberry pi
 
 Besides these main components, the following exists:
-* [**Test Report**](https://github.com/xwilen22/ConanMower/wiki/Test-report)  - tests tests tests
+* [**Test Report**](https://github.com/xwilen22/ConanMower/wiki/Test-report)  - test report of Mower, App and Backend
 * [**Lessons Learned**](https://github.com/xwilen22/ConanMower/wiki/Lesson-learned-document)  - the lesson we as a project group have learned during the project
